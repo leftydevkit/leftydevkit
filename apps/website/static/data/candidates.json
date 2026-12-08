@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:07:18+00:00",
+  "generated_at": "2026-12-08T00:24:05+00:00",
   "window_days": 2,
   "queries": [
     "Trump corruption OR self-dealing OR \"conflict of interest\"",
@@ -10,11 +10,368 @@
     "site:reuters.com Trump investigation"
   ],
   "stats": {
-    "fetched": 225,
-    "new": 25,
+    "fetched": 234,
+    "new": 51,
     "kept": 300
   },
   "items": [
+    {
+      "title": "Trump Administration To Be Investigated For Stealing $300 Million Settlement Fund - PoliticusUSA",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VQ2lHc1VVa0RraHl1RF9EQ3lhOXZ2TWFmYXk0ZjF2ekpsVUw1N1ZTMVRVTjIwQVVGSG9TVUY1MGNBNXM5czhIcWwyUVJ1dWZma1kydDBlNWFBNFRaY0QxTzhxV3JRS1YxazI1dTEtN3ByNTlxb3d0eDFR?oc=5",
+      "source": "PoliticusUSA",
+      "published": "2026-12-08T00:09:00+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Nvidia raised Trump ballroom donation to $25M, Blumenthal says - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNU0ZsZHIycUlVbDllWjBPQVZrcGNUNEdRMjRpWEtuWVFnbmJ6MVNLUHItWTRtakpkTkFlZEQxaWZ2UzJxYVhvRUg5aVNsdlB1Ul9VdlFUZmJfbm85b2dDbEFjd2FHZnpSSWhnbVJmeW5jNlZ4MVdJcQ?oc=5",
+      "source": "Crypto Briefing",
+      "published": "2026-12-07T21:57:26+00:00",
+      "query": "Trump \"no-bid\" OR emolument OR \"pay to play\""
+    },
+    {
+      "title": "Watchdog Flags 20 Corporate Criminal Probes Dropped by Trump That New Congress Should Pick Up - Common Dreams",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rYVE2djlIeTdxNll2aUxhcHJTaGF2cHBYejVxVE1vMTFIcTJxYkZOQ0lENVg1MlUyQ2Y3Y3ozeGp6dk5CbjlUTjFpZFVNMENkWVlxMHlhQXlHVGFBbUJwZzdvYUQ4VWY1T0hxUmQ5VUh5NGNvbHc?oc=5",
+      "source": "Common Dreams",
+      "published": "2026-12-07T21:55:26+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Trump\u2019s DOJ Settlement Slush Funds Follow Obama\u2019s Precedent - National Review",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRE9WeXQyQWx2aVV4YW5yQ3VJNzhiSTNDaXlBX0xsNlhtaWhXZHAzeWRjZ0NWcVUyOXRnVWJOMkdGeEszb0hDeDNsSnBuaEtQY2pGU0FsSkpzWGg4bWhOM0NIZUdRMEx2TzNkZlZkZFAyX05UeVdrM01qWHRXcU15UGgzaU9qamJ4UG1mdjh4VU40aU9vUlhHVEJSb3g4NHdCWWQ2bVYwal8?oc=5",
+      "source": "National Review",
+      "published": "2026-12-07T21:22:35+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Trump Media Stock Plummets 12% To Lowest Close Ever\u2014Here\u2019s Why - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdXltZ3ZsTTlxLTgyb0U2akZCb001TUxnSWJ3S2RfYmdmRUx5dnJJdmJCOVYzM3JqdlV1VGxubnYzNTg1VlQzWHpRb0EyOHdMSG1JYXJQM1hzc3otRHpuUE01bExUb0VYMzlieFJTV0xOR090NjV6djJoS0E5cVJTYlNBSm1QNC1qZTVOUUo1a2ZWeVNnNW15WGU2bzhiTTRySE5uMHRaWFNvTm9UcjNYYW1PcXZoU01tOU8xUnV6T2ZodUs1X0VFeHVuY3JfU3hfSjBweWc3NUYyTkJqa3JKUFV5dWFtTElDQWViS3pR?oc=5",
+      "source": "Forbes",
+      "published": "2026-12-07T21:14:52+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Trump Media Reportedly Had to Cover a $25 Million Bitcoin Margin Call. The Stock Is Sinking 12% and Has Lost 74% This Year - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRWx6aFJ6UVdMbnQ2OHd2aWxCR0YtaU5lU2d3dTllQXpLNnRHZ0ZvUVUwbTQ3UEFpbzh0bG5MWEExSkhiYkJ3U0hjd0dLeDZvWlktZ1owcHp6SmlHTElxUzZqdW1RX1ZyYXd3MUpoRG9VcXpoaEkwSUNVMTVIUmV4X1h4TmwwZU1YUGN5Wi11Vmc3WjJ0cFNDUnNydGIxQQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T20:03:28+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Trump Media Reportedly Had to Cover a $25 Million Bitcoin Margin Call. The Stock Is Sinking 12% and Has Lost 74% This Year - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRUtJMlFoNGYyZXo5THpKUG9CX09SZ3FYV29peTFzbWo5SDRuYUw3OEMyd1JVU2NMNlNCcFY3NkpTTy1jZ1JPUWlOdmg5VzUyZEpTLUwyNFdwZEpzUWZEbWl1RmxkYW1STktBMWpid3A0LVdBaHA3VHJZdU1VdU1yUnQ4V2E4SDJUQnRJTHJsc1p4M05oTVNkOVp0T0RvTjFYTXotRXF3bnVTc2RkR0M5UXNyckNhSm84NnpYbnM0cEZRZWJtV0RucDc3eEw2MndMcUhSNVBYYU9qc0F5cllFVTFVLWJxdHBjVGRkX2pBN0NJb1dj?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "2026-12-07T20:03:00+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "'The Only Person Wasting Taxpayer Money is You': Critics Blast Virginia Gov. Abigail Spanberger After She Criticizes Plans to Use TikTok Settlement to Pay for Trump's Arch - The Nerd Stash",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOajFicEUzRjBMaW5kSmVxNkpvZ1psY29HQUFQT2hXc1BtMGtsXy14Y280X2FoNzctcVBfbXZVVVBGZ3drODgyWWZpeXRxUmVweVlZUUh0b2dkaFVSejlDcndIbFZaVEpxTHRvSS00cnVaNUM2YjVKVkZNRi10ckpxWEUzY1MxbFY5eGFTOXA2S2wyR0J4Z2JqWjhFWGstNEZ1bXdXMnRJN0pZY0phMXprYU5hdGV2WUo3ZndtTmdpaHRkWTVrOEdOcW5RYzlCSXRZcmJFZnN2eDVaN3Rna1FzTjZyemtJZVozN1VVVEZFcHRwT0VJZnFrb0d6SUFsajNvbWUtQVUzckpUU1JxUHRfZHVhaEt3Y2xwUDRDOQ?oc=5",
+      "source": "The Nerd Stash",
+      "published": "2026-12-07T19:30:00+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "DJT Stock: Trump Media\u2019s $25M Margin Call Puts 87% Bitcoin Liquidation Threshold in Focus - FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNTlhcmpTZEtTdnRZZUlQNjZZY1hTWGVEbndPemN1bFczajNHdG5sRUdDdS1aWmhiWGtTWm9ESTZZUFc2ckd4a29TOEZPREc2RFV5amk5MDlXVkw5N1NxcnNlczNJZDBma3J5VkViX3ZtajhVSUFiaC1LYjFsRjJhMS14Zk1aYW9ZN1d1QWl1ZTNza3M0c2tXdmtvM2NDaUtEOHBYWUlkeFhTQzRoRUFhSg?oc=5",
+      "source": "FinanceFeeds",
+      "published": "2026-12-07T19:19:38+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Why Is Trump Media (DJT) Stock Down Today? Crypto Sell-Off Deepens - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzBuQmFSV1NIdHBxWEp2QkJ0Vk5zblh0MGZ1Zmw2Zld3NFc5UldOOTVyVlBWZjBadTBIb3VTYmdNTUVWY1hHeS1XU2wzaTNISkRhWlp2by10cWplZDJPUFZsRFFmWTBwS3dDeHdUdmY2M3g4REZtNjFFUDRwMGNGcmIxM0VDX3FyRlEyYUZUOWZyYWl5OGNBejk5dXN5c01va0Y0?oc=5",
+      "source": "GuruFocus",
+      "published": "2026-12-07T19:18:14+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "VA Gov. Abigail Spanberger: \"TikTok settlement money to build [Trump's] ridiculous arch?...The corruption. The lawlessness. It doesn\u2019t stop. But Virginia\u2019s lawsuit is stopping the arch.\" - Blue Virginia",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNektNc2M1eWhKRm1qRDF0OS1BSTJRTUc0MUg0TGlSeDlobThSNUZjYU02X2dDeDJBZXpIRGpNalJkV0QwMFVVcTNaaXpkYXQ4ZjFuSVpvWE9YaGt2eTNwVEtvZFpjbjEtWE81TnVfWllzVklwRXZlek5wZ195WV9HVjEtWTNJSmxZSTRCSUlSNnRkcG1aY0VlYVNkczMtUVpOZEhBMV9CX0l4ZTI4S2hIVkxHUXd6RkxFVzQ5Y19UZjQ1emJ5U3hfQzVweWs3ZlZOSXY2Z3B6YWFaa0FHNmZXbHQ4WG90bk5QbjVuN0NaeGhtWEF5dDhiVlljOFlpTVVWckFrMlc3c1NaMDAzeGViTjNsaldvekgyWmlRdzJ4dUMyb0NjWm1PTg?oc=5",
+      "source": "Blue Virginia",
+      "published": "2026-12-07T19:15:05+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Trump warns shutdown could halt foreign aid, troop deployment - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOczdiN05PRnJMaVI2M2FZSmNFOUM0alFQVkpoU29CSXNiNWFRWWlteS0ya2tlR0FSU2pHa0dVM25DYllDWHBDRmYzVU9qM0hYT3ZMRVF5LURIQWo1bGZHOG9PQW83TmEtc1VZMWEzMTk2MVpoSFlxWG5NYkFOc2xfYnN3SmVpeE1pRWlra2NTdXFqQQ?oc=5",
+      "source": "Crypto Briefing",
+      "published": "2026-12-07T18:25:52+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Hare on How Trump\u2019s Embrace of Crypto is Undermining America\u2019s Diplomacy for The Conversation US - Boston University",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN19mTW9qYlJwTG1wakM4ZVVjZU50WktLNG1ZaXVROXRpcWpsVi1PNWpCZkdkZUpqTDhLcE5fYUpxSEduMmRjMUZTYlpYcEVES2Npa2NyZzdsZURmc25lT0E0dG83TUd1cEdrcmNXMlJWWUxxc0FubENxMm01RVdmRHlmbFEza3Z6ajFhOHpqUlRKTUY0ZlpnZTJTMkFLQUx4eUtaWGh3UFhicUNOaV9oSUstdmJGbkxwUHc?oc=5",
+      "source": "Boston University",
+      "published": "2026-12-07T18:08:01+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "'Remind People of the Corruption:' Top Democrat Offers New Plan for Trump's Ballroom \u2014 as He Begs Party Not to Tear It Down - RadarOnline",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeHg3bE15NmFNVWROdkFBRXhnQkR1V0NYNnNJemY3Z0tvMFhnRGZpeTV1b29ELWpaVWRicXNpcHAzTXRnVi1STHhRZkdfLTB5NU1wNWVsbHZkVWtYc3Iza004ME5SR05oVDRuRlFlajJmZTk4OVFtNWdvdjE2N1BQQTdUcE9qcjA?oc=5",
+      "source": "RadarOnline",
+      "published": "2026-12-07T17:45:03+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "\u2018A really long list\u2019, US lawmaker plots Trump investigations - Tribune Online",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlI3U0IxN2FhSmNxT1EtUlpjU3VaQ1Zzb2ZNekdHcU5nT2RlS3YyblB0RmRDcmFXa0c4Z0tHVjVwc1ZwVHJQbV9NUHdOdnBfV2dWY2U5ZkI5NHVTanM5Q2xXYlhzS3VfcnhNQ292dVdGUW9VQi1fcnhDU21ITEtzQlJHRVc5LXV5aVpTQURkclpKWXEtNDFNbkxoWdIBoAFBVV95cUxPcHdiWHlDYVdLaTlTRFZRQWs1a091dnh1ckxfLWJyRXA0UDNEMGhrX2xDUTRVZG1SanFiSXNMd3BuQnZFY0lLY1BXX3JfTmgtejlNRGlOemN3Tl9kdU5pT3RIcC1TMFA2RlR2MjRqcFl0Y3hCdTBwQkd2TWpJWnFvVU96NUlzM1VvYmViRnNEVjYwM0Z0TjBxNGxYS19MYUtw?oc=5",
+      "source": "Tribune Online",
+      "published": "2026-12-07T17:28:04+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Trump\u2019s 'stench of corruption' is about to be exposed - Alternet",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zVXBNRTd3V2hMTDZnWDFwSHRoRnlRbm9OdDdTN2cxNk5rNkN4ZWMzYTRVWkFjUHJhMkNNWUFnTWlOVlN5YWFDUUg1WEhDZk52MmZ4dXhlLVlSN3BSNHFCYmEzYk01VmZlNDhN?oc=5",
+      "source": "Alternet",
+      "published": "2026-12-07T16:20:00+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Peter Schiff Calls Trump Media\u2019s $450 Million Crypto Loans Possible \u2018Disguised Bribes\u2019 - www.btimesonline.com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZUljc1ZKeDZLWXF3T1g2SVpERHpxSDItZENCWjd1Tnd5Vmctb09qMUpuTUkwTU5ISHd6OHpXQWtRYlE4S0o0cFhqbUsyMGI3YmRzbE56ZEEyN3NwUDgtWVdnZ0VidExPN1YyTTRmbHdfLXo5VmpFTHlfeDZUTkZaMUs0cGhHZFVqcVRiN0dja3V1dkxELXVtSGZ0eDZnaUp5bXctbnVSWFI4UnZDanBncWkwMlBtaF83QmlfTTJ2QzM3SDZFaUluN2lEai03MUVjS2lrX3k0a2o?oc=5",
+      "source": "www.btimesonline.com",
+      "published": "2026-12-07T15:51:00+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Trump administration corruption piles up, and more - Daily Kos",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUh4QlJFM0NYLXFoR0FFNzZTWFlya1VkQXoyT0FjRnBBa1R3VkRYOFZuQ21zVXhXb1dNaEZyMkpfQUdyUFRlMGltakJTV2FYeVRCYzN6NE5lcVViUGFPSEZueGk1UnRYbklKSDBwUUJGWE5oUlItMEttT1ladjlMQTM2S2J1SnhWeHM1YWh1aGE2WF8tV0l3RnhRVFBlQ3A3T2huaG9idWxKckVU?oc=5",
+      "source": "Daily Kos",
+      "published": "2026-12-07T15:43:59+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "DOJ insider reveals the fix to constitutional loopholes exploited by Trump - AlterNet",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MSmZaZ29ET1lzUlBQQkRvSFdKUWdFRjhHM0ZiaGlXcUFNQUFGdFZYcjVTSTJzMjZJLVp1c29GdG00V3lPM002cmVuZmkwdW1HNkdObGxIcDBSRm1EUFVjOUtyWQ?oc=5",
+      "source": "AlterNet",
+      "published": "2026-12-07T15:32:00+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Bitcoin Climbs 8% as Trump Calls for a \u201cGiant\u201d Rate Cut: Will the Fed Comply? - BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MamNTQkpsYkZmQWtUZzQ0RWQxTlF2Z0M2MjhpVnhhemZ2aDVsMk1wcTlpUWRNRHl1MmdEVGNJcHNPZ2VYd3V6dkFUUUs0cE4tTHhVbXlLTV9udVV1R210UmwyMA?oc=5",
+      "source": "BeInCrypto",
+      "published": "2026-12-07T15:21:29+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Trump Media stock Analysis trades at $3.79, down 3.93% - The Cryptonomist",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbS12cDdDc3czaXl5U3BfVWM2clhkTThzMklQRExQY0ZwNVBnOHJQMnRwUnlRdlNuTnBGX0dEcXpUVmhQS0N1Mk5scUhsTTcwUUJwdVlJc3I5U2FGa0dldXVWTk8yUU1ESkRlOWJOa3M3RThIa1UyNFZOUTZOeXhEYXFtaDg?oc=5",
+      "source": "The Cryptonomist",
+      "published": "2026-12-07T14:46:25+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Fox\u2019s extended primetime lineup did not discuss alleged Trump family corruption a single time in the first 11 months of 2026 - Media Matters for America",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN3dCNnA1V3JIYWU0Qm5taUtrSzVGejZTaFhSSUU1S3hCRTNQUlZ4c1R2ZGp0cG1maV9kaHVteWwyTXFIR29qSVh6czltNDJQZ19jQ3k3OTM3dXNGTmNtV05aNk1WYlpwRGkyNm1yQjNfT0ZYUFlfbFh5cU5IallkRHZUSmh2b0xTMU5zRTRpbU9kNVJlX0cyUFQyNnZJdVJoc19WUVVFQk9ldEFJTzcyaTBtWnlhNmhTR0taLTFIaHUyM285ZzQw?oc=5",
+      "source": "Media Matters for America",
+      "published": "2026-12-07T14:46:06+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Trump Media received margin call from crypto lender, Reuters reports - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWE40Nm4xeFVJbDdyWG9Yd3JGc1l6d1hvS0MxbjlnaW04TWw5TlJ6UXo3QmRvcXlrb3U4elA0M3ZEMm9WX2dxdVEyck9iQjBYRGVzS3dqM3d0TEJkRmZrZ3VMblFpREtxV19TaWk3bE5QVmdRbnNnMWRhblFpcEI5anozSlhUUkRSSmdOWURQV0dyWldJeVdNMlN6eF9pYkFhNXZqWDdDakdjVWozczluOFRkVlRlclNB?oc=5",
+      "source": "TipRanks",
+      "published": "2026-12-07T14:46:05+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Trump is embracing crypto \u2013 an industry that undermines America\u2019s diplomatic prowess - The Conversation",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVUk0ZHVZNzVXbTZXZzd5Y3NHT2JvYUdhR2c3Z1lyYXMzQkFqSlBzaTVzRllZTjVLQzZPdnNoLTRITl9KTjZNMW5oaGEyeE4tckxwMXJMbVpWaThfUUdNR2lkaWFYUGdVN3lNWGxWalMwRlAtaHg5MGY3UGw3bFcxS2M4eEFpWDhDcGczOHdKTmZwVTkzc1ZsSGx3ZDNFRnR0bW9uODZqcU5SQzVSN0VGemk5VExkU3c?oc=5",
+      "source": "The Conversation",
+      "published": "2026-12-07T13:19:25+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "*PROOF* Cryptos Ahead Of The Banking System!! Anthropic's New Statement! Trump Interest Rates! FCA?? - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aMlR6Mnlma2JKdWVfWEwwWnhYX0VsU1d6NHpvcHFOOTVJaHV4QVpwcXFYYU5XUE1kWWtF?oc=5",
+      "source": "Howl.Link",
+      "published": "2026-12-07T13:15:10+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Barron Trump's $150M net worth ranked against his siblings' after crypto crash - The Mirror US - News, Sports, Celebrities and Showbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZExmdmJLUi1KdFIyU21NWmNEcnc0cTEwYmd0a21iQjA3VTAyZVhXWFJpX0Z0alNzLVR2QnhUNVNpNXVCSUFPNHB2VmpRdklISXpiaHFqeXNBVmlNVFFYaHhSaXpzSVBjZkFhbnRCUzFHUndCMTA5aHVNMk1yWjVHLUJn0gGHAUFVX3lxTE8xMTJ4TXktSlZCckdsOXhLZjNFNU5mTGZhZEppVVF3ZG5LVFVKNHFJelVOa3FpWnE1Y0VQdHIwbXVjUjJJYjRxbXAwcUxvdHhucVM5Mi15TnBJMGNsak1SLVdLbjdjZzlKdkNhamdhQnZEMnBzVlJyc29SeWJ1RWg1WVpzWFhJUQ?oc=5",
+      "source": "The Mirror US - News, Sports, Celebrities and Showbiz",
+      "published": "2026-12-07T12:00:00+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Trump's Crypto Grift Is Collapsing, Costing Investors Billions\u2014But His Family Has Already Cashed In - Common Dreams",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aSGpfSEF6OGhjN05HWG9mN2pHeXlhWHBpakh6RUVBQnowREtSa1BwaW1CRUo0dUdtclFROGIwVmdUMmw3cE9CSXlvdTJmNUlOSmxOb2ZoWk9SYVFwSWFlTGZIZDQ4bHZ4THNDUUpn?oc=5",
+      "source": "Common Dreams",
+      "published": "2026-12-07T10:34:18+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Margin Call Bitcoin Loan Impact on Trump Media Finance - The Cryptonomist",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92S2ZIX3pYZTBVMVAxYm1ReGU3b1B5UzgwQjExN0J5U2ZxcVZPSEc2al9IaEpGaVVMQlVFbFNaV0FvU2VEVWRrWHg0UnNvTGs0dVBGRzhQenVUa2lVeXVvVW8xcm8zMGtpLTMzbjg0a0I?oc=5",
+      "source": "The Cryptonomist",
+      "published": "2026-12-07T10:30:08+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "\u2018A really long list\u2019: Huffman plots Trump investigations - Politico",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVXh5ZmJRd2lKYmZTVkRDdklydlpvLTM5VjJQNUw4YmRSV3RrMWlpSWdCcWhIMGJ0N3psaGtjUGdFZXpXcGVZWGU5ZU1WdDNyN2JaLU1CT0FrREd1NkdPSzdncm5DQjJJdTFqdWlsUHJERkJUemlzbHJFSldHX0gxMXVKcWpQeHBYVEZfMFZnOGI5THp2Z3VhRDdwZmIyTVRrc3J2Mm1R?oc=5",
+      "source": "Politico",
+      "published": "2026-12-07T10:00:00+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Greed & Stupidity Crushed Trump's Crypto Empire - RealClearMarkets",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZkpXU19rQkFQQ3VMS3FDTG1KNmZfdmVxcmc0dXo5YTdlbGxNZ2doeFhzNHFNN3FfaUNKVnFfRkk3d0RyTEtvS2txbVVYRDNGU2JQMlptS3lOUHBMMWxhZjRHeGV6eEdUdHdmcC1oT1BEWkpHendrbWNMY2JzSnFCX3Z0RXdpZng4ZjhNMnF2cXZVeTJ6ajRZSWhYUU9wNVM0bGRoUmZrX1E?oc=5",
+      "source": "RealClearMarkets",
+      "published": "2026-12-07T09:06:47+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "From public allegations to investigations: Who is accusing Trump of corruption? - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOV9QVFZqLVlMdW1TdVlwUkJoTWdDWFFrX05veWp0QTdwVllDNUdheWR5SFpmLTd3YkgxaWVEMWIza2ZRTDBBNzJ1bVEweFMxWHJraTFGUnhoR2RnTmF0bnNfWFFrel8zd05mallvWXBGVEtLUFhUOHJrMnJSQVNwRUw5VjNXSGVmNzNvNnYwb1ptYjhFTFE?oc=5",
+      "source": "Traders Union",
+      "published": "2026-12-07T08:39:46+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia - BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PQXhneGRORmdENG14LWZoakdRM1dpeTNCcWV1bGY3VjJmb2F1S2ktVnpOUlYtNjhWWUppQUc2UE1hQ0JqM21XQ2tEellnZVVyYjJQOEM2X2ZxdHFydU8xRUZsa29iSTQ?oc=5",
+      "source": "BeInCrypto",
+      "published": "2026-12-07T07:49:22+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Vietnam's leader prepares for Eric Trump meeting amid crucial US trade talks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGJXNWlJZmZSbi1aclFfTFlBdzJxOEZhQVU5eXhNZ2xLNnZhWkZrWEhhdGhIUUlDcEFyei0tQWFDcW5fcVNlZ0xWU0dwbm12WXRfYVFlUTY4czBJQzNjUnBRQWY2MHRzakhBYVBwdUpiS2l2Z2t1VzZqTEpha3hqdlZmTks1eEZFSmYzMUpuVTBSV1NqVHpDak8ya3JnZ3FjRXpRUW5BTG9LQVY1MlFtTUdQQXRHLUNjYWowZTVmQXU1TW1F?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-07T07:26:04+00:00",
+      "query": "site:reuters.com Trump investigation"
+    },
+    {
+      "title": "Trump Demands \u2018Giant\u2019 Fed Rate Cut, But Crypto Traders Are Betting on Back-to-Back Rate Hikes \u2014 \u2018Housing - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPM2txT2RLbnpuVjM0NVZVUlBVcDI1cHFBQklNUVhYOTNHXzI5SkRVd0FHRmFXOW05RjFGdUlwck9uMURnU1lIeExoMVEtaUsyeDVYRHM5YzhpQ3psTXdHMXl1bFhneE1kRllpdVpPOHlINUx0LWhaMTZmYk5QM0R2OXNEYW9RVjdfOVFJejhiMmZTTzcwTXNoVkp0UFJIZkF5VFBLZmVKaEM0RnR2XzU1cVNreXVhYlNaaC1IZGUtaURqNGtBUTVJeGtSaXNaV041dWtHVzFNQkR3MXZpVV8yak9neFdOUmIzQ0ZvUDViOHppLWQwY2VnZEZDc29waTlESWdPMVFGS0xybHNDNFVOREprSUVSNnFmS0c4WEJiZw?oc=5",
+      "source": "Benzinga",
+      "published": "2026-12-07T05:23:33+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Trump Demands \u2018Giant\u2019 Fed Rate Cut, But Crypto Traders Are Betting on Back-to-Back Rate Hikes \u2014 \u2018Housing Market Is Dead Because of the Fed\u2019 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPelh4N2VzdU56SXV4MHRxM3p2eXVsZ2l2cUhXc2RVS0lMZVBYUmV3ZnphU3IydDVQMnU1Zk1IOExSUERnLVIwNGZrODdSYXdFWDhoX1BmWHhGQzd4SjdncGVjX2hTYTFSQmxoOTRPN01OV09nNjFtZk94OVBnWS13NDVvVVp2VS1wLVhaWGExd1VjN1lGUE5LX0RqR2hteVpGMzk4SjlfZjFXcGdsakc3S2s5QlB4cUI1MVRfU2doelBwMERZNnI2cWdnaFhTeUtEaEZ3a05tLVFRZFR0b1pHVmxubGtJdENPVGlaV1JJblVoczU5aGxGTVRlT0c4UWY5Q25WZjBBbnBoTlhvZGlvaWc1eTZ2dWlESlR3?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-07T05:23:00+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "JD Vance Defends Using $300M TikTok Settlement for Trump\u2019s DC Makeover - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXNvNlJtTS01Y2Zzb2FoZWNlbkhoQ0JsdVdRWnc3aFFDTkluakgzZmg3cmY1ekdza0s3MUtNZUxvQUM0bWhiUFNDaGlhRFQyNVh3b1JvR010Ny1HeENzdldZTU5YUFZfaklJeXh2YTFFV1pvX25QazNsYjAzRjgtRjg0VC1nQnpBQnktTTViZFBHeHM2cXRfZU01T25sQ1pMR0lQMw?oc=5",
+      "source": "Newsweek",
+      "published": "2026-12-07T05:03:00+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Trump Demands \u2018Giant\u2019 Rate Cut as CME Fedwatch Signals 100% Hike Odds - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YOWFLeXl0Q2RsWFBabnQ2OWF3Y1owaGw5bEZrOXFMQUd6Vm9FZE9uS3JrQTVjNU5iRXlhQWJNUFItVlg3VjlsVVp1MGt4M3hrV1dfRDNkRG8?oc=5",
+      "source": "Cryptonews.net",
+      "published": "2026-12-07T04:43:35+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Trump Media Hit With Crypto Loan Margin Call, Sends Additional $25 Million as Bitcoin Plunges - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QbU9oTXdQaDhXeXFQd1lGUVdfWTI4MXQxeFRmamV4Z1BJMU9oclNEd1BIeXZ0cHNKTTBydlNGWDJUTFNvdUVodF9jYjNNOE1zaXJYeUlackViV2xrMTNzT3d0aUx3M3dXWHdBUWt3am5MVjhCcHc?oc=5",
+      "source": "BigGo Finance",
+      "published": "2026-12-07T02:06:00+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Farsnews | WP: Trump\u2019s Key Arab Allies Brace for Corruption Scrutiny as Democrats Win Back Congress - \u062e\u0628\u0631\u06af\u0632\u0627\u0631\u06cc \u0641\u0627\u0631\u0633",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqMWZRQkFlZDVmTTNpRV94WGRJWlJWNFlsQ3ZqNW1WLVJRUUNCd3h6a2JVRklQeXVZUHdwRG9hb25iOVFpa0VCUDlqREY2Y0Etb3dqa0xYQUNwT3hrOHpB?oc=5",
+      "source": "\u062e\u0628\u0631\u06af\u0632\u0627\u0631\u06cc \u0641\u0627\u0631\u0633",
+      "published": "2026-12-07T00:49:32+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "What probes await Trump as Democrats enter Congress | American Lens | Michael Chugani - The Standard (HK)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLU15TDZYRmk4YXB0cVFYRnIzX1RlRWdLa2VaaDFFT1VKWlZpMmdsbm5QSWN6eXRqdlRVOHc2ZnRJUGJLUGxpd0lWY2kyVDZnOEotcjlkcjlabDhYRncydHRhS3UxSGN1WWl4ZWl3LVRETTBBV0t5bG5JWmpmMUdaUUZPUzlmSnJ2bFdWY0lQVkppNGswdkNfcERsWlRfbEFuQ2dyOHREYTNpa1ZTcHZJVjFGMzREandRS2IwX19jZzN0UWlZYl84Nmd3cF9wSGZMUlE?oc=5",
+      "source": "The Standard (HK)",
+      "published": "2026-12-06T22:32:41+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "As Trump-linkedcrypto token plummets, investor losses hit USUS$1.8bil - NST Online",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGMybXhCbGNnRU1jODRBTllyc0p2Skt3MG9yci1sSlFKQTRLZGFwMVBWRG9pWDFOZWo5b0VKLVRtUjRrSndQeTA1eVNpZXMwMnNmU2ZoT2dGUzVkdDRqcER3a0toQUF5ZE42Z2paVzlEOUhUZHljUHpwVC1XYV82X3A1QkZGdUdfaWJqdm15VjBxa2oyLUJiRHE1OFdWaGZTNURTRHVMSHJ5ZW9Qak1JWDJjRmtZNHF3QVRMcFNn0gHDAUFVX3lxTE5uWnZJckxTVzk3YjRaVjRVUVhpaGh0WkU5SjZ5LTVjYkNCak5Kc1REbHliT3dpQ2cwYnAxTUhReHZObUdLNnFINGNsOEJYNWJ6SWxNZXg2VGxDalNyQ1hNc0s1ODdjTFRiZFdIaWp2dEZBNmlpenpORTY4V2NtclBvSC1peEh2QUNYdTZzWFd2YnFpcGZ5cUlveWJwVXo1eHJpdE8za2tfcW11ano2MFhYdTdCZlQ4RjhfUWZIR3NXSUxIdw?oc=5",
+      "source": "NST Online",
+      "published": "2026-12-06T22:16:12+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Bitcoin Climbs 8% as Trump Calls for a \u201cGiant\u201d Rate Cut: Will the Fed Comply? - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JWWF6WU44eEJ3ZGZiZnBmWVBmc0ZxVHNHMGRTODZ4ZUQ3enRHSEpjcnFzWFFHaWRZLUNIV2M0a1NuWjRQc2I0blZ1T0F6T1NKWjJZZERUREQ?oc=5",
+      "source": "Cryptonews.net",
+      "published": "2026-12-06T22:04:20+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Trump discloses 21,000 securities trades during first year in office - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRXRKN3Z0andHTXp5WjRNQ2xkUjcxS2tCeHpfdG9EeFRpaGM1Q2IxZFM4akNkQm5IZkt6NnEwRFNsNUQ2VUpYaXdaQW5LZEFsNC1OcHhKNWczS0QxSDZ6RE9qbGFieUdvaHpsNldGczhQa1hTQjF2aGZiSl9wcUhlaENId0I5VWx1cGJFZ1NCM0IyY2M2LWtKRkVDX3I4WDYz0gGmAUFVX3lxTE9Dc2ZEcnpkNmxPUVphbjRJcnBpaGNsM0EyVXlsQTFwdmg3TWZXekcxSUR0cGp3RWttdU5NMkRFVkZlV280MHV1V0RQOWtrTzlLQTlRQkE5eGpXaF9Yajh2NC1ITkdqSmhYcFY2ZFlLeE9nTjFKWUdKaG12WDlVTzl3VWIxeTdJRldpOFpsbEdXM29abG1KejFLLWdnWVBBVEtXSHdtU2c?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-06T22:00:26+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Trump Media & Technology Group Corp. (DJT) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JR1JiZF9IcFZLUW1SeEpuT1lvc1ZYQmtLTlNNYTZ5UU5iTFA5bFlxcXRrUjRZRkJ3NlFKSjZLZHViNm1qTkZ1SjlyNFJ4Skd4?oc=5",
+      "source": "Yahoo Finance Australia",
+      "published": "2026-12-06T21:29:44+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Opinion | The Trump Crypto Crash - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUG15R1NvY3c1VUtuY0p1VW5GNkZvblFJQl9vYWdQS2MxVGJmRTk1UlVtRUlSUmM1clYtMGlYTmFIUHZ4MHJmWEEyVThwcjF5LThHNjBQYnNQQ2h0ZjNkRVVIanJqNG9oVWRSSVNhYVhqMVQwTVdzVUZHbW81N3h4eEZCZjU1cWM?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-06T21:18:12+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Crypto mogul sues Trump family venture over alleged fraud - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMzNzRVhILW1GbEx0N2JfZWpYdmlBVHlSQ1kySTBaUDJhSVVXTmtESUFGRFRkMkVLdWVqbC1ERThyUm1XRWJNYUg5REg1cGdobE9iNzUyNlNGcWpHVm0zRkZ1N1NneWg5RFhLdGFqVHd3VG5NSG1ReUoyNjZJTGVyVGxoV25jdnNfeE4yYzUyTThVbWpjLVJjOUdB0gGfAUFVX3lxTE1yblB5UkVvQWtCOGlOdktiWkZ3M1ZYMzhCa21TU1VSajZmOUgxVi1FSUJzX3laQ0J3UkpBLUdNWkFVY2hyRVpyQmFFYy1xV2FiaFUzTnpIZ21mUnF4SDY1ZXh1XzA0aldlMmpPVzZ1c01iaHIxbS0wS3BzLVhuTWJBOVhXVEo0dWhseGFEV1dleTFyTkd0NGNadDBqam5SYw?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-06T19:39:08+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Chief economist says Trump loans 'look like disguised bribes to secure favors' - Raw Story",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UbjBlS3lNX1BkSjlrT1hJV3hDS2Jydmk2Rm9VRVo5ZzR2dDZDVnBVdHlJczE5ZVkzM2JhaDR3R1diSzY2WXo4eGxsX3R1WmhWRXlidUhoTko4bEMtWFc40gFyQVVfeXFMUGJ0cTZVN0ZEVEJ0bzlaaDA4NnRPWnU2VGtTX0gzV3R2eHlZbGs5QmZ4OE05X2hXN3dYSDQxaVVzLWJTTUl4TDBNc1J0TUgwMndReU9DeXRNWFlFUm5hQVlGNTd6YW9ZYVNlWGVjdGlYNllR?oc=5",
+      "source": "Raw Story",
+      "published": "2026-12-06T19:33:00+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "The Case of the Missing Trump Voters, Exposing Union Corruption - \"Get Real\" w/ David DesRosiers - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUNZUWR1aUlhdGRtQy02YmFVOE9vTmY5MU9hWWpzc2YxWnExRmFOeVByVmRJc1Njc01fRHhmTzZCbUVaT0EtN1ZPeTBKMFI2UVlkSFJpTWFMSGsyN25QYTVMcHBIQmVTT0cwRXgxclZxZlZ0S0FieEhRZEpEVm1CV19KcW9HS2tpRmRmZ1cwSVkxQ3ZxRGp0dzhB?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-06T14:00:00+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Barron Trump's net worth ranked against his siblings' after crypto crash - Irish Star",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbDJ5YmNla1otcHVxV2M4aE9BN2tEXzFDZ1lnekV4WFh3Mld4MXVoUEdVYU54dkx3UlowcFp1X3hmREZGVGloY1JydE5MZ0lTYVRiMHBCelhabVpXdVYwcnpGaXBnX2hid095S3hFb0JjOVZyNjdDem1qSVplUUJkWW8wR1FwX0w3RDNF0gGLAUFVX3lxTFBsMnliY2VrWi1wdXFXYzhoT0E3a0RfMUNnWWd6RXhYWHcyV3gxdWhQR1VhTnh2THdSWjBwWnVfeGZERkZUaWhjUnJ0TkxnSVNhVGIwcEJ6WFptWld1VjByekZpcGdfaGJ3T3lLeEVvQmM5VnI2N0N6bWpJWmVRQmRZbzBHUXBfTDdEM0U?oc=5",
+      "source": "Irish Star",
+      "published": "2026-12-06T13:00:00+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Kalshi Market Puts Odds Above 70% of 2027 Trump Crypto Ban - TOKENPOST",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnZHlvWDdUaVpFVWl0cTZSQjhBRlk2SExCazA4UU56aEJ6Q0U2MFdfNWhxSHRkc3NhSVVUUk9waVRlSlBSUGZjbjU1aERvVDRtd3dzaUM3MUNXZzA?oc=5",
+      "source": "TOKENPOST",
+      "published": "2026-12-06T08:24:31+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Sen. Schiff leads probe into Freedom250, the America birthday group offering access to Trump for donations - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd2lSai1Kb3pfZnhhUmxEM3h6aUs5VThIRW5NMmpfTGdTQy1OampyX21SX1RyMjhEN2tacHJXQ0lkMlREbXdjVG8yTVI4cVF3dkZDOG9MUW0wcnRTcmR2WW9mOVlUTzhWMWl3eXdhRHVWWmE2S1JMZng1OGpPQ3VOQXctc3dXSmpONHQ2TUF5cXd2Qm9vMkgtYVE1QW9hdWVmUDFIMVZHMNIBrAFBVV95cUxQM0VlblN2Y2docWQwWE14ODFaaFlyaWU4TEZDaUU5Q2hXTkxuSVREdGVjb3RDOHJiYmlrY29yRzJYbVBTUUdfSFZkbl9zNVg0TjJlWTBHVUtMNnR3M09Ya3VYTFhtcGRHVDQ4cjRFd0cxaFg4Sy1FOF84MFdCS0d4bGtndjhzZTFDQlp1dng2YldtMzY2OE03UllRN2ppNWZpVEwzN1E2b2xsdW5Z?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-06T00:49:20+00:00",
+      "query": "Trump \"no-bid\" OR emolument OR \"pay to play\""
+    },
     {
       "title": "States now the frontline against Trump's corruption as his DOJ crumbles - AlterNet",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83eXp6czFnZDAxSnlIT1hZMS13SXlfY2pBaGhWaHFBN2c0SmZoWEY3ek9FVmZ6d216b1ptX0E5TGNQOExDcFhYV2ZCMlAycUNodWlyc1JrNXh5aWRfNVkwTUhBVTRZckhwVzhXUw?oc=5",
@@ -1756,363 +2113,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLTQwejRwTjdCMmJLR3VCeGZDbzc1LU1tWnJ5QUZ1enB0YmZDd3B6NUpIVjRVZzdEV0lhTzRISHJKNmN5UW4tbFJHczctY0hOamdnZmhmWU5meXpzWGd3S0NrYWtDVy0xLVpWejFaa0hzZmpDazI0ZHJTVTVoeS1ORXBPN0E3UdIBiwFBVV95cUxOSElYUjd3WTVZU3hBMlBGMkJqa0tPd0xid3JrMGZkVXVZci02TVdiUGVGM2V4NUdnWXJKNHcwZnFWU01LNHdSWnBVMTZVX2lQa0VxWmFpRXVVc09QQ0JDRVlTdjhhMWFDbWJYdGpvREgtSy1Yd1I4OHBLa2tJWUR6REtta29ackN3ZGFF?oc=5",
       "source": "HuffPost",
       "published": "2026-12-01T01:34:13+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump\u2019s Main Crypto Scheme May Be Headed The Way Of Trump Casinos - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdGNwZVczSEpVWWU2Z0lWLUFuLUo2Ti13TWxLOV9IQ21MU0NxXzZxeFlKbnl1UDIxYUY4Z3l2bG1DMnhxYVlLcU02RjVXNE5wNlZUVU1yZUxURUNLZkRfOHFyak5lenJnNmdGZ0tqMDF5Y3VBeXgtZ3BzMlViSVE3aQ?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-01T01:34:00+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump seeing shares in his crypto and media empires plummet - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSFhNT05jdnhuMzhTeC1HRC00ZzFPOVdTUTBtc01BdnpmaVd3aFU1TkJGS0pGYk50Y1FYdjEwampjREZaSW53aWc4dEZ6SDN4eVlGV0tYMFdTMnNYWEFVcnRTZWlxTXZfRE1ra3Fna2ptLUJaTWdvZ0Y4ZTFWX2lhb0dmck5Kd1doUnpnNTViaTBYYkd2X0xhcW5aWktMQTNZS19ZYzJMNVU2UkhxT2tXb0JYNA?oc=5",
-      "source": "CNN",
-      "published": "2026-12-01T01:02:34+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Fox News' defense of Trump sounds a whole lot like corruption - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkUtRHFWY0J3dWpsU3A0M1NCa21OMnlQamFHLVlQZkNfdnk4RnRMV2ROUEFLMFk3cTBYd0dRRUplY19ZYkN6aDYzR09NV0ZkUDROcW9VeklaN1IzQVZhdU5mLXFDc0RQVU0tc18temRoQTZZS3Z1WUtSckdsNjdUTjctNDZHR01KTDlfM2V5UzVfTkNkR0swMjRvdGNmRjFhWk1scVVxZ1RGa0JrckZNd2M4dGVSdw?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-01T00:57:49+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "More Than 10 Financial Ties Between Trump Family and Nvidia... Conflict-of-Interest Concerns Ahead of Jensen Huang Hearing (Roundup) - \uc544\uc2dc\uc544\uacbd\uc81c",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vbUtSbWdIdHdCd3pJdVRkb000SGdjVUN2bTNWWTM4WUpNY0dyOEQyMEJMWWx3Vks1cGc4M00wS2htdzJaSTVpWVAyOERiUHNzUzRkclE2QW02OHBrSWlOZU93QUxLWFFNNk9qMEVIVmtsNEdud2lV?oc=5",
-      "source": "\uc544\uc2dc\uc544\uacbd\uc81c",
-      "published": "2026-11-30T23:58:58+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Time to Fill the Ethics Loopholes Exposed by Trump\u2019s Nvidia Dealings - The Contrarian",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzbWtKdy1vN2dCbEJnOTlQWHRFODBUN0pFeFZPT05KQk5ucGlYQnpDbDhZS0ZmbTkzc3ZUUjZPblVqYVZOX3plc1ZSVW5KS2YweDJ2aC1BbmJpejVzeklpNzZxMmwyQVFzSWRDYkJhVUFxRjZI?oc=5",
-      "source": "The Contrarian",
-      "published": "2026-11-30T21:01:30+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Donald Trump\u2019s Crypto Venture Takes Big Hit Days After Investor Dinner - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRm96a1dtWUJYTHRCUms4M0ZKNDZXQllTOHRpcE1hM0dYeDVwMGdPQzN1U2ZsM2dMT1NSSXhnLUUtem1mOWx6a2F4OG43SG5GOEUzQkVmOWpRMDZkSTYzamJhWnh5MWVPbkhaQUpUbWNqZm1OMU10UHd5NFFKZ0pJWmdqc1NsNTBFSzhDcG1rRUc2UmVTOEFJWkNxVXl3WlE?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-11-30T20:02:24+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Value of Trump cryptocurrency plummets as Democrats push ban on bets - Nine.com.au",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmtsTW5ic0gwUVlaMEY4cVVrOEp1SGZrbHdOaUZZYm00ZExkUUpZeXFZOXBjdnR0SmRxWlBMNE9seVU1Q3hlUTM2RnpwNU1sVXhka2JYcUFkTUVVUDdVU1JITDVrcjZkTUxrcTlJRW9xWjR1RWEtNUtjai1WS19rRGdhRFVDZjlybVBJR0hYRlQ2bWlCempXNVMwT1RCSTR0Vm5SSGNyTkdlT3hwemJiTWM2d0RqMUxtTnFmcC10Q1Z0V3pKOFJB?oc=5",
-      "source": "Nine.com.au",
-      "published": "2026-11-30T23:34:28+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0ljMThua3Q2SWM1WmNXTjlfSVB3WHFaMmJVSl9sYzd4ajVCSzRGYTFwMjF5VnJSM1RoYWw0S19CSzlRZnNRMnBLUWtRLVlldmRNVTUxNThzcW5lZXo5Vmo3U0xLa0JpaWwtcVpYUzN0RzBSMWdmSE1DckNBOFhKaFNmRUFCcERxdTh5UmNjSm9tOWw3NVg4VGhuRFZqRUNlenc0cDV3TVVMYzdvMWlPUE1NZ3I1THlaNXc?oc=5",
-      "source": "Reuters",
-      "published": "2026-11-30T23:16:42+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Al Gore says Donald Trump's Nvidia trades look like 'corruption' - Wonderwall",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUTAyczM0dm5KNGpCdTM1Mld5MEI5OUZKSkY2QVpSS24wd05lc1dOdnFaNGhoMUZKLTEwM1lBN01meEZKdXNjTjVHN3NaNzVTQ01ZdURGYlUxeHZ1SVZMZE9hM19DM2swVzdvUmdzM0ZISG1DaTgxNnlYMG5pNVFXbzRxbks1UXhsM1lhMDZpRjltQ3htbkhJS1J4ejB3VXBPT2NlY3JYZnpCTk1abDBaQ1M2TjVJSnBXOGV5Y0daUWk5akUzM0dpVDZwNlpaZUgt?oc=5",
-      "source": "Wonderwall",
-      "published": "2026-11-30T23:07:24+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion - CNA",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazNEWWxVREJ1TVZ3WmtUU2hmVzdoQ2stTHRTZkdLQTBoRXdEQmR2UktwTDRac2ZZQXo4Z28xNDhlUW9qYzdPUHFLclphbmViVjZlZEdIaTRpVW9QekZWNDBEYmpWNW0tZmZhNnNoNTEyUzhwTFNKOU1KZHM0aGVPTXpmVTlFa3I3MzVyMUZzVG0xeUFDVEV1WjNWazBRNzN6ZWwtNTVEZk9BZEpNTUlOYU5PeXA?oc=5",
-      "source": "CNA",
-      "published": "2026-11-30T22:55:41+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdk5TZ3ctMnd3T2huTFF3WmVYZUg3M0wwX2hEcEU4SWxUMm9Od2xwaTZsNi1RM0VTdE9XcEFhcndPZW5ET3c3TmxDVVNCMjlEcFd6c3dudF9XckxjRFhUSjVobmFvR3U2NE1obFRTNkplUFRmc2hrOHd1OUhTSFJOVkZ6QzJLR2dpNmZJc2VkcFV3aDlZT0JFVk9TdlNHbTF5d2pMdW1pWEo4aHQxOVhNaTZwSUQxNkU3aktOR0hYN2dVb0NpbmhGcm4wTHNqU0ZGempmZXBR?oc=5",
-      "source": "TradingView",
-      "published": "2026-11-30T22:50:10+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "\u2018I already wrote it off to zero\u2019: Trump-backed crypto plunges by 50% in a weekend \u2014 most investors can\u2019t sell until 2028 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY1FyaUVUYjFKcGgyTWRWZHh2cDU3VnJoRDgtSTJYRjZoSG9HS0E4VmlPZ2FOMFN4T0VHYld6TTVUZjBZaVZ5THRxQUE2MzJ6REw1SlR3dzlERUxtNFRMaXh4MU1Nb3BHM0hVcVhyZzZIT2Q2Vk42MzhDakFWNGZFTURJczV5M2ROQVpQTXpLWGlXUmpCNDZ0eg?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-11-30T22:45:00+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump-linked WLFI crypto token collapses, fraud claims follow - Ticker News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUVpxNXkyQlRBcFhNVVQ1STRMQlF0dUpRR0tZTVpPRjhuMXZueEJMeE05Y2tJanNIbVp3YklMdTRhMEZTVFk3NFpiMjlURmtyRnN3SElVMkZMa3pBc1dYYm5Vbi1HSFBDd2toNERLUF9GNFE0X2F2LUVISl9QQWYtRmxxWGlobUNHRXI4SzRaQ3g?oc=5",
-      "source": "Ticker News",
-      "published": "2026-11-30T22:41:16+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump Media clears $883.5 million in debt with $450 million Bitcoin loan and eyes BTC sales - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oYjJrT0laVjRnRDg3M3lXUEo0WS03cUpJbEVXTlJNZENBdVFzbjRVMFZXZzBrdUIxTFNVTDBXVUhyMWduclFMazVGM1RObnpMaEM0RVFOV2s0eEtBcThHb3kwZG05NTRzX2Jqa1BFaTZ3ZzlOeGtkTTZrNV8wWE0?oc=5",
-      "source": "Crypto Briefing",
-      "published": "2026-11-30T22:33:09+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump Media locks in $450M bitcoin-backed loan to clear $883.5M debt - Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjZXeVFQa05sR3U2SmE3Q09QNTdTVFpDb1ZPWHNfUjZkbUt1SVAyNjctXzZLX0NCcHJvODRCVFB6QnBTeV9fSDEteUhqNEZHNzlMNFZHVjA1U2RWcUhucERHUTExMUJhSmg4TkFWR3lnVjJ6VEplTDlGZEFtQ3lBNlU3NHNyczdzZ0lkNWVsYksteXg4ZVR1cnVOVkRWek1CMkE?oc=5",
-      "source": "Dealroom",
-      "published": "2026-11-30T22:22:56+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "New Wave of Sales from Trump\u2019s Cryptocurrency Project: They\u2019re Selling Ethereum and Solana - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jR0FOcXBGd3lwZ3A5eEh1Uno0SmZvZzFTMXFqMnY1NDNZTk1TcXRPOTkwVFlJNXlBQ1pCX0hDTzNlQUg2LWF5b01qN3dPSlpTV0d6bkktTUU?oc=5",
-      "source": "Cryptonews.net",
-      "published": "2026-11-30T22:18:25+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Crypto token tied to Trump family loses more than half its value - Washington Examiner",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSVhnMzAtZzVBR1Vic3RpRmxyZzRTRm5VTWFjZ2djaEhkZzNOa3pWYURRSEpiam53MTZwRGVmTWFOZkc2eEFVSWRJLW5nTHRxeUY1M2NUYU5xWjJFel8zM3d5eVFnQWxiRTk2MEtsaXFNUlBDRy1WYk9BZVVuR1FOa2pxbkNRS1FTWWZtZnlESTd2bkZpUVdaWEhVOGxpR1BiY0JXNElOT2R2QjBZcUlQTHhEcFRQTU8wZmxfa0NlaThqcjFGdWdPazdLU0JpMHRHeEVmRg?oc=5",
-      "source": "Washington Examiner",
-      "published": "2026-11-30T22:13:30+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump Media clears convertible debt with bitcoin-backed financing as crypto holdings face pressure - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcGc5eEI4N1lLS1hMeEo0T1Bkb2FVdmZJa0lsTnZkbDRYYW9Zem1lVHhrWnp6dXlHSFp6ZWEwTThRaTQ1RzhfOGlRYnV6RHVzS3o4RnJYTjRaM3k3d1EtUlR0Sm5GU29ycVZySjZCMmhXRHlHMDdjSlVBZWNNclhMSDNRdVA2MzFxd1hxY2x1Y3BQZ2ZvVzBzVVBlMkY2YUp2aUE?oc=5",
-      "source": "Traders Union",
-      "published": "2026-11-30T22:09:33+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump Crypto Ventures Show Cracks Amid Loan Moves, Fraud Accusations - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUpEUHB4VDZOM2xOWkJyYmlrUURoSkxqNGlLVmdXampzNzREbE9vbFpOLXpzUEpxTEpCLUlFN1FNMEIzVmhTekRnbl9Tc1RIeVBHdDV2dzMwOTdkSEVoTE92amU1Y1lnbTNMMVJfSjRWR0UwWmpJWVZSajdkQ3h4cHlRWHdTOXNaR3UxY0ZHZHRVdmlDcWkzZVZWaDNwT3BsajJiLVQ1aEdwM1ZxTU9GZHRYUW1RbVVjM1JIVFZR?oc=5",
-      "source": "Investor's Business Daily",
-      "published": "2026-11-30T21:18:00+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump-backed crypto venture sees token plunge by two-thirds in weekend rout - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTFd5NjNDazBoc3ZsekVzWFJiVjhIbjJCNW1vV1lucURsRFB1bHFUQnQtVElFaUZQNGFjWnMzLUVVRFEtSFZCTnpYSnEycnFnOGFlcXBNdTE1SGJ1Y1d5UFdueGxhTGdhR0xjX1hpNW9YMFAxNk9JVFU1TnRQSFF4UFA1dHRnaGVsc2NnTWg1MWZ2elY0UXl2ZWd2RHh1eHpmWFMtTnFMazZMU0xtdXpSZGY0TVk4cW1HdFFONmEtUkptSV9IenZjekk4NE1pMnNtY3Q3R2RR?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-11-30T21:09:10+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump family's World Liberty Financial crypto project suffers sharp slump - BGNES",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGctX0NCV3Qydm1MVlFRX0V0Q3hidW5WR1RUUWo0dE5YMDNXNTZDa3N2ZHpMbnc3dXN3WVBTMWlueWQ2ckpnUFRQeHZ2WFg5ZlotV2VUa2lMU2R5VHQtdVdWT2ktR2EtQS0wU3phR1F5N1FRano4c3hjWXlNYkg2S0otVFZiUzVMS3R3c3FLT2VlNkNUNVRUb09ualFGRnRtOGxZWQ?oc=5",
-      "source": "BGNES",
-      "published": "2026-11-30T21:07:37+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "I\u2019m Absolutely Gutted\u2014Gutted!\u2014to Hear That the Trump Family\u2019s Cryptocurrency Has Become Worthless - Esquire",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFVfOHhwcFlXWHFMRWNhb2kyNEFjbFFCY0tmOHAwdEVQREtDMUdhYmJwQ1czcU1MZ3NkNXBJX3dzYmRQU0J6VzU4LVZuUlF5Yk9mWTlZSnpTb0dkTnkyZmdLV3FtdE1tY0t1ckJEVW8yUHFsUFc3dk5pZ2Z4aXBoa1pGck9od1dwdXlFQzRlMmRKUDdnc3doMmFqMkpmeFJQZ3lN?oc=5",
-      "source": "Esquire",
-      "published": "2026-11-30T21:02:00+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "World Liberty Financial repays nearly $14M on Dolomite, withdrawals follow - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tMU9KN0Y0ZnFwekxlaGNVRmtnSVFFNi1ISFNDZVFMdlMzY1pwUDJ0SDZRaE5sVU1ZeDAwdVVxalMzZ3BUbXFOOW5hQU9TT2dBX2lfTmxGa2w3Yl94T09DbmFoTjRxYXlTblJ3M1BJSUZiX3RBNnNDMGFRd25zdw?oc=5",
-      "source": "Crypto Briefing",
-      "published": "2026-11-30T20:52:59+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Crypto borrowers rush to cut debt as Trump-backed lending pool runs dry - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kOWUybURTcnQ1UUpseXp3Y3ZNUzhPY1BWbzhVc01uTFc1NkNFbjdjQnVEeEt2Y1BiZkk0U2tuZ0k5MDREbnJ3cjExR0dZODVaZzZ0Sg?oc=5",
-      "source": "Cryptonews.net",
-      "published": "2026-11-30T20:48:09+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump\u2019s Crypto Venture, World Liberty Financial, Abruptly Collapses - Futurism",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzcWhRd2gxTzlHVnR4aUVnT2ExenBnS2o5S01KdFZGQ29zZnd4T1dEZFVabGVwMXRRVWpEVjFlNU1RMmdiV2NSNmdtTmxPWWVpbTUtb3RjMGM3LUVTMzQ1VEY0SVZBdkhndDJ6dUlJbUIwcjVjbnc?oc=5",
-      "source": "Futurism",
-      "published": "2026-11-30T20:19:08+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump Media Slumped 28% in November. Can DJT Stock Get Back to $10 in 2027? - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcU5OdDZzVHUzd1ZReWVJNUh2STVoQWJmT2dwdk5ib05vbUdnQmMwdWJ0X0RINHZ2ZHNwdlBUN0VOdnBTbkxrX05GWmZGQUJPbzVSLUk1ZlNLZERVQzFXZUxrRXgzLWwwUW5MS0d5OFoxc3hIV1hVME96ZFE0bEFLdnhZOXcyLTRsNFZ5UjhWTmV1TjlJMTJ4eW9UTnN3Mmc1SVJkWjFkZjFMb3AxaWJZaTVpS2hpdw?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "2026-11-30T20:07:00+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump\u2019s crypto woes deepen as World Liberty token loses more than half its value - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa0JhLVQzcTJqdlJYdld5SkJfb1F0VTJMU2RDS1JBcWphM0dMV1lFOXRfVG9FZEp3RDIxeHF3YlhKbnRDN18tcFhoc2dwbHZHSmdydUpBMXFOeVFnZGhtVXctQVlVeU8zOWFjMTRyOWtrZ0Z0UmlSVkt0WmFKZXhqUWY4LWNxZw?oc=5",
-      "source": "Yahoo Finance UK",
-      "published": "2026-11-30T19:59:36+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump's crypto woes accelerate as World Liberty token loses more than half its value in a few hours - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX29qMUdiT3VDSERVX0dqR3VRcmpCdlhuS2gyN0YwODUwbmx0ZmQ3VF9CVm5zRGM2LV8tQ09wUVlxT0FjVElKS1pYX0Frcy03bEYtVEp5b2h1SF9tSXNjelpFUnRsSUlnM0pITkNwblFXMkJaWWQ5WUUtRUlIeHpuOGJBM2EyMDdraHJfbnhsem54VHpfYVRSdEt6QU9lTndnZkZWMEZvWHNUQnNx?oc=5",
-      "source": "Business Insider",
-      "published": "2026-11-30T19:59:00+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump-founded World Liberty dumps ETH to protect circular loan - Protos | Informed crypto news",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSHBZV3o2djJWQWJmU29aeVRkRzhvVlloRWk2VzVzV0kxYjlOWmx4NjNjVHpSbXRneUdWVkVfdnhsVmlfbURwSHNNVExpUjhmT292ZUc1ZUdDRXBDM0dvVWgwbk9wTHBGWl9Vbk5mMldOM09WMGF4cmhpZ3VqaGFQZk02NlZnejVWTGc?oc=5",
-      "source": "Protos | Informed crypto news",
-      "published": "2026-11-30T19:45:52+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump officials boot Kristi Noem donor's firm from deal once tied to 'impropriety': report - Raw Story",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yRmRqdTcyUXg3dzZLTFkwY2pIZW4zQ3RuUFdyVzFQOEVuQzMxeWw4cE5pcllwZW4waGQtel9YSklZUUh3WFJ5emtmc3l1UFljT0ZmX0p4a2VGVEpWSWNaLVhLRkZFbjBVb0xCRll5Y9IBb0FVX3lxTE4yRmRqdTcyUXg3dzZLTFkwY2pIZW4zQ3RuUFdyVzFQOEVuQzMxeWw4cE5pcllwZW4waGQtel9YSklZUUh3WFJ5emtmc3l1UFljT0ZmX0p4a2VGVEpWSWNaLVhLRkZFbjBVb0xCRll5Yw?oc=5",
-      "source": "Raw Story",
-      "published": "2026-11-30T19:18:00+00:00",
-      "query": "Trump pardon OR donor OR super PAC"
-    },
-    {
-      "title": "Trump\u2019s World Liberty Financial Token Crashes 70%, Another Crypto Cautionary Tale for Black Investors - The Hip Hop Democrat",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ29ZOUhwUi05Nlh0bGtOSFVLeEVibTRZVmtjaEN6cTVUZ295RUtEVFVXZ25Ybk9oWktfSzQ0Z1djVWtUVGtyWkoyZlJldHVDUVVNdTEtb2V0NzJjNjdPNXhwd0R1Z3NFcVEwb2pLcjY1SzUxWmdsWE15dEduVnJkTnV1T0R0MTk5UFIzaGxxTVVvTldncEF5ZGRyRU1tMXVIU2FJeGNpenFjemtIeVBxYlRHNDZCNXJSS29IRk5NbHQ5bnVTUndVSWFFd0tQX0dqcV9EUm5IWQ?oc=5",
-      "source": "The Hip Hop Democrat",
-      "published": "2026-11-30T19:10:46+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump Family Crypto Project WLFI Sells More Tokens for Stablecoins as $8.4 Million in Assets Moves In to Defend Position - finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13azF0OUlPSVBOQjktNFpvbFFKM3F0N0lXSE43cnBZQ2wtc0xKS0taM0ZUUml0cnFvektFU1B4QnJ1NUNJMldPSm9LLXp5eGdSdXVzYk85dVNaOFlieFZVUWdPd0VkMjZYQTg4cVJyMHpJTU9kdVE?oc=5",
-      "source": "finance.biggo.com",
-      "published": "2026-11-30T19:06:00+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "A 6-Cent Move in a Stablecoin Linked to the Trump Family Is a Warning for Crypto - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaG44V3JuWVJlS0FaQ08xUldsclpLSVU5b2dwSUxuTllJbTZKb3hpbkJxelNYWmJlV2MwUGxvdVNKcmxJS1NPdkJkZGV2VDhhZUN4OThlS09ma1hndXpKSW84TTFxV0QzeGxISFRNRnVnNGJKdjdCYWZHdENMSlRvLWo5aC1WTUJqbkRWYmRLZmVXM0haSDd0Rlln?oc=5",
-      "source": "Barron's",
-      "published": "2026-11-30T18:49:18+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump World Liberty Financial crypto plunge compared to FTX: WLFI - Fast Company",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNY3I1SE1IVmZ5QkUzTWZUYXkwZlpRTEhJXzRWenBDY0swM3JkeW5QX3RycDBkeFhUNHJZVzBXd2JfR3l5OXNoRXZYRFJqUHpzLW9qVmFhZlk0U1pSTVNBSXlRRmV1eWl2c1NiR2xPX2RfU0JCWG9pR3N2bFlyMEE2dUkwYTdNVWswTlU1VllzQjIzWVBaNGtLYnZnalM2QkM3YXVDVjZLNzdTUGhsZXNxMkwyMjlxMlVaR1YzejRITlhaOXlaRWQya0ZpYUNpN0liX05DZHpMWk95WWZhNlYwQi1fc001V0dJ?oc=5",
-      "source": "Fast Company",
-      "published": "2026-11-30T18:33:48+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump family\u2019s Nvidia links raise conflict of interest questions as Jensen Huang prepares for US hearing - Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOHZEM2xOXzdsM0Zlc0s3WHFCV3pnb00zZURyMzlVZFZkSHRXOU5OLVBGemgtV0NXZ3JNNDZTZV9obDB5a0xkUmVsc0E1NTZ4YzRPRWxOaFlUMnNYZVl4ckRRRjhmY0hpMEhzQW5mbi11enBxT1pxcGVwYkNpajBHRkJlVFFNYUR5dmlrR0dGZVJRc0d4SVRBalR4QmprLXBLVXJVUFNVSVo3dEVELWpCN1BZUDVscndjN2ZXX3Y0cE16aUF3MDRnSnlQaDRDVVZNS05sMHJCdGFKWXNSOWNNTExfTdIB6AFBVV95cUxOeUlwcWlfbnBLQVFMZFpYblQwa2hGM3M3UnNRNXRoYUh2RXVqQ2M1NFVkc09qMXhPTEZGWUdpdnFFWlJuZXZLaWsxNTdycExSZW5FTktwQVpJUER6N1NXU1MzSUotSnkzaFRXMC1ZdFFSMlFfVWtZNkF5c2pHVUJtZjRkSThGVHdWanhtQ3R4UUhaLXZEWW9CNC1JQ2ZlY1E1eUxCN1lZUlFLYjhPYmZUWWF6eGFNdmRaMmF3aEdGM0pVai02SkVyektYbUU2anJ4YVVyeWRPM2N3c2hhU2FvOXJYY05yNmsw?oc=5",
-      "source": "Firstpost",
-      "published": "2026-11-30T18:26:42+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge - The Block",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPekZpSnZwR3lNMkZnaE9oNy1VelNxZzFkUVVRVTVPenBvSXhCS1dPdnQxcTkzVTc3S2ZES09SRnU2aUc2aTR6Vm51THozV3gzTktDZDdYbTdlekVlcVlCa0RnOGo3bzBxbVBPcEVKdVlvWXdnV1pDRF9kVUppUGJPWnB6V0JteHdUNktNdUtSd2l1bDgtZHNYNmY0TWVYVkVNUmJpVW1yTkJlRy0zZEFxMDJ6X3BrTTYzaUYwdm5DOG1rN2daSmc?oc=5",
-      "source": "The Block",
-      "published": "2026-11-30T18:03:00+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump-backed World Liberty Financial's crypto token continues to slide Monday after weekend rout - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTh2Sm1JNGlSRDdQbE9oRGFyMlFONDhzUGpkbFlIXzdhSW9wNGlva3N5S1ByTWJiR3dlRGxmc29vbUR1NlRmTW8tNjNJcmNwUDVJUTFXSmtma0FEZGxvWFlNQlU1R3hKb1VyZ09sbHA5X3dycG1jdmlGWkJrZTBlMlVMcWxaQQ?oc=5",
-      "source": "CBS News",
-      "published": "2026-11-30T17:28:00+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Solana braces for December 2026 token unlocks led by TRUMP, PUMP and WET - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3pjRC05a3YtY1cyNVNtdDVlZklzVTlQTDZSVGo3b3AwMGdrQ2lMcjc1ZGdRRTBNeWRWNVo0eEZoZnFreUZVc3ZDSG9IZUJoNjJrOGx5VmkyN2I1VG9FMFFXNXFGLTlmalA4a25xWTI2eW5LandPcGxnRkh5WVphNmZTbw?oc=5",
-      "source": "Crypto Briefing",
-      "published": "2026-11-30T17:22:01+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "US-NEWS-TRUMP-CRYPTO-FILEPIC-GET - The Quad-City Times",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lQ0ozQUZSLVhyaFkwaXQxMDZZdlFlVWVMbmxTVDdjQVkxV2hodVl4YTMxVGpPX2tkbjhOeU9fY2RQeW1TVDdOeVdVWVJSVDNaai1EdG9KZ3dmTFlXWTVGMW9qTFhvSDRwVHptRlF1SjEzV2dpV0E?oc=5",
-      "source": "The Quad-City Times",
-      "published": "2026-11-30T17:15:13+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "NYT: Trump Family\u2019s Investments In Nvidia-Linked AI And Crypto Ventures Raise Conflict-Of-Interest Questions - VINnews",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT1ZBNGhqdVA2azc3eU42RFRkcGc3d2dfQWFLTTFQaU5FWXptR3JUZjNZNy1tYkxZZmJiQkVHMlhQQURaS0E4dEphM3NVNHBnR3JocmF2cUNqM3VwZTE2dHBfVFdHWVlvX0o2UjRLMmhuWGRzbkg2U1lDcTZSTDRtcTVEZ2hLQkNyVm1zR01tZUJNWWdEUEhxUUFZdmlvNnNYN29lWDBxd1MtaDBlczhJUzRfTTZubzZyWkdrbmlKaWFQclg5YVNjWlp5WmxUR1hUc09nXw?oc=5",
-      "source": "VINnews",
-      "published": "2026-11-30T17:04:30+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump-backed crypto token tumbles over the weekend - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBidVVONTNPNnR3bTFTU3d4NjJwZTM4RzJPU3FnZGZwZnRwTEtmVU1ienRlTkdPcGsyUnFaTk5Pam5nZFYtLUplQVNfUjdiRFZXNDR0Z2o4NDZsWUJnemxaR2EybU1ORkd4TzRRTFRTbVoyYlZxUU1CTVFwcjNvZ9IBgwFBVV95cUxQR3F0LUZYOWRnNy0wd1hoeHFQQURmNjlWcFAyVHdtNEZvaDZMT0Viak8yajkzb1hFLUNvVTBUenJ2dFpCVjhTdjBWZzUyV2JkcWZGUDFjdFpRNml4RXJ1RkZRdFVhdmVTQ0xBT05PNnlOcE1EdlB3dWZ6cU1KbUpqdUhmUQ?oc=5",
-      "source": "The Hill",
-      "published": "2026-11-30T17:02:00+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump family\u2019s crypto venture under pressure after main token loses over half its value - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcGxtVWdZamM1UXc0S3NTN3RNc01OZTB5T1RfSm1CUllYYy1iWGhhYnlFQmZSSFNDc09qdkwtOHpjMzhsanVQUFNfc0JLbWJiR0duVUlKYTdPbW9WazFmZUVneUtWN3BEN2R5ZkhJYUEzMUE4bm9pZ0dtVVNQcXhocnhkeHZsWnVYVUpIdVRfZGE?oc=5",
-      "source": "The Guardian",
-      "published": "2026-11-30T16:49:00+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "President Trump-Backed Crypto Token Loses More Than Half Its Value in Weekend Market Sell-Off - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2cxVmZhREJNNm5hZDJyaENEbENsOEZLYXo1cUpQUHJBTWRxQkhpTTVCNzZHTnZPYnE1dGtTWUZ0Z2NXLVROVldsRENGN1NRaFpHWXF1cHhCaFl4b0lMdldBaFZrUmk2dDR4aWoxdFdtcU1vdTZvUmVveUFaZzhyRXZDSnRhMjVNNmJjWWVVbUxBc1pzdjF0YTJZNENlU25kdXc?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-11-30T16:44:32+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump-Backed Crypto Platform Leaves Lenders Stranded in $105M Pool - The Tech Buzz",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUtrTXRieUpRdXlYQ2lEd0xIajdDN2ZxN1FGeFpfT1owNDJGYnR1SzN2ZFpBa2J1ME9xaU44Q2N3UEFmREVZTTZhM1doNFdwOHQ4T0FNOWhPeUdYQ192bUhRREg2X0NlODNrc3AyUmVtcFoybTd3LTFFNXZkejFPc215cmxDUVZ2YmhBa1VaWUUtRFA3UFdDdkE1NmtzaFk?oc=5",
-      "source": "The Tech Buzz",
-      "published": "2026-11-30T16:33:52+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Donald Trump-backed USD1\u2019s recovery masks a $105 million liquidity crisis on Dolomite - CryptoSlate",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWjc5MS1qRVUtTkN6UG9wQnp6M3dvMmprZjc4VmtpUnR4aGNySUFGYTIwcUVTRVhGOEQtX19XMWUxWjVSZzhtcmdYVWZSYy1WNEhKUzVrM1BJeloxd2Vfbmhpbkx5M0dmQ2pqWGd2SUMwZlhkMU43cTB2d3VjT2RMWDY4MFhIWTZRR0JISDVHNEZfRWM2dnUzcVpVNDM3QXo1V0l4OTczQjRHRGxC?oc=5",
-      "source": "CryptoSlate",
-      "published": "2026-11-30T16:10:26+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Trump's crypto is now worth just one dollar - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUFdrMUM2UGp6QWNFRlVGWS0yTDdoVXlDNHE0RGZpT0dGWnFhalJ3bGF4WklINEpTNjdfbEI4UFU4R3MxSE1ZOVA4TUlQdzAtNDd2akdIT05FZk5LcXJCSGJIRklCemQ0NUkyaU1XTXJyaXhMeVZOdXJ2WXJoWVg5OXB1ZHRoUHlKZUZsV2ZKM3I1ZGY5R1cxOXJVcmM?oc=5",
-      "source": "marketscreener.com",
-      "published": "2026-11-30T16:04:35+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Rep. Subramanyam Talks Corruption, Oversight, and Deposing the Trumps - https://epsteincoverup.us/",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdnJ1TnROZnVKblZQV2VvU3RRS0p5LXJQaS1zR2tWZnM5UE1Xd2dGcFVPVlpQX0lKVkxkcjVsemRwcmJ4V2ZzNTI3aWZDMjFtOXpaUDBaNTJhbDhodUYweVNoTXVWWGNXNDFpdS13VjZ6UFFUQmhYY0liYUxHajAzbklvSFgtVmZ6ZEVtQ1RFNkV3MkhEaVNraXpCRVV5VDgtd0E?oc=5",
-      "source": "https://epsteincoverup.us/",
-      "published": "2026-11-30T15:36:55+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump\u2019s Net Worth Falls Nearly $300 Million As Crypto Ventures Falter - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ2pXWlJNMW5mTHBiZkUyZWVQb0l1S0NQTDNSUTB6Ny1xWkpfTF9nN0FTVkxLWXMydHJmdklzVHl3RHBYR2VpZkNHSml6VEgtVzdPbWRrUXlQdEJweTNhNWtKN1oxTUlRSWYwVmE5Rm1VZlhUU0Rtc0VaN3pPcXRfaDl5MVNMdUE0bERrdXQ0VW5Lbk9objB4a0c2VU1HRmNYZ25VeXMzZnB5OEhtNGlvdjR3VGhWODNzR2ZzcEVB?oc=5",
-      "source": "Forbes",
-      "published": "2026-11-30T15:27:06+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Cardano\u2019s Hoskinson Predicts a 2027 Investigation Into Trump\u2019s Crypto Ventures - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONXpxY2JzbHFSejFlUExxVlRUOHpWSFBodGppMGVKMFdLa1NBbmEtMzJ6M2FLc2dUWERsdjBzZkFQT3JodVN3elM4U2xhMXlIZElzRGdlYzlDZnRZa29GZGFzNzV4eEEzd0oxYlVxb21mczhDSTFzQU5hQUlpN1VlYVE3M3kwSEhXeXNuazNqQWY4eFl6S1c5cmJvTWszYWVqa1N1MUgyclcwQUEzTEFzSEJ0ZzRCMmxuZ050dnZXZ0NmOHVlNENmVzR5TjJBUDct?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "2026-11-30T15:21:00+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "Hoskinson Blasts Trump Over Crypto Corruption Claims - FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVc2bVFJUUFQQl9xT2VGdHEyaE8tbEFOZG51b0Ffdmx1WnJHVGk5Z0h4VHpFTkVMYzR2SmZBdksteFNwbFNiMnVEWFdINldDUFl0QTgtRUFEOTlKS0tfcVRDd2JLSDRKdTFFa0NCeFBsQlFpYnkxNUhqbW5BbmpHcVRvcU0?oc=5",
-      "source": "FinanceFeeds",
-      "published": "2026-11-30T15:14:18+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump\u2019s crypto collapse a sign of humiliation to come - The i Paper",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZF9tSVN4M3FXdC01UmF2MmdwOHlXZHRhNDZXWTZFUTZ3VFlCT3RHVURxUXNVbXRrS3VTYTl0NTJHTy1XcEZKUTBQZFltNmNraWVNUTVyY1NQQUIwcGUxMFE1WkF3bFdoMnliem5fWlB4YncwYTNPLVA0R082WTJYLXpvM210VnlHZnVmZUxsS2MxbkxjcHc?oc=5",
-      "source": "The i Paper",
-      "published": "2026-11-30T14:29:25+00:00",
       "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
     }
   ]
