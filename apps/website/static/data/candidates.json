@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:07:29+00:00",
+  "generated_at": "2026-12-22T17:53:32+00:00",
   "window_days": 2,
   "queries": [
     "Trump corruption OR self-dealing OR \"conflict of interest\"",
@@ -10,11 +10,291 @@
     "site:reuters.com Trump investigation"
   ],
   "stats": {
-    "fetched": 153,
-    "new": 23,
+    "fetched": 181,
+    "new": 40,
     "kept": 300
   },
   "items": [
+    {
+      "title": "Trump\u2019s AI task force tells agencies to fight AI threats with existing laws - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OalFDejZnaGI2bG9aUmVIcmdoaExmR0RLYjBzeENwVTJQSlpFX3kxSkFNZWZRQk5nTmRCYndtZGF4MXM4MTNtSXphV3ZYYlNPYURfUGUwUWxaaDB4SHVxNEJHSWNCdVB4LUxQUDNjNmdicW1n?oc=5",
+      "source": "Crypto Briefing",
+      "published": "2026-12-22T17:35:48+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Jeffries Calls Trump Library Deal \u2018Corrupt Self-Dealing\u2019 as Red Cross Learns of $25m HQ Sale From a Reporter - fish4news.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdG5uT29Gb0Rmakg5eFlSbkJScGhmcVZLM3dVd2g0VjFMcHhEZjdzRzBCTmtkbXZqXy0tazRsWm9RM0tXaklMZ0VIYmhUdDNWTkNiQW9OcVduek4yQy1NeFhXNkxYTkZqMTRDUi1TcVo1TWZSeHp2c2N5RmNCaU1MS3pVNA?oc=5",
+      "source": "fish4news.co.uk",
+      "published": "2026-12-22T16:13:45+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Trump\u2019s Peak Corruption Loots Public Coffers For His Personal Gain - Talking Points Memo",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXJYV1BTNWQyWHVlbTJjMTVva2JuQkR5ZENkOU1sa0NLU0NzenhtV0lFMnhQYV9UZUxiakJUMEhGemFXTmJZQllMVkV3Ym1TX0hLNnBoTW01aEh0cS1vVnVsVmlzX3lHeTFoRFZRdDdVYzdOVnRIVVRqZlRfMU9mSVFsb2hTYUdZbnZGQUtpQUhYdmk5MXlCelU1b19FR2ZWaW1CYzVkZFBHT1pz?oc=5",
+      "source": "Talking Points Memo",
+      "published": "2026-12-22T16:02:00+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "America loses it over \u2018corrupt\u2019 $25M deal that gives Trump control of Red Cross building land - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTGdudU1rTGpxclJ0b2VNbVZwNXVxZGhqS0hnSWdsZUE2TUd4dmh0bnAzTmJaT1VuVkE5LUlleHUzdVNHLUN2d1NqU09PaVlUU3NNNTRQTjFjQXVodGRraDZ4N1p1SzVsc1FPRmhmeGJHSTNPQzNza3BiVnQ2Q1VMQkk4eWtMMjJLLUt5cXJFcGVpTjhfUFhiNlc1Si1OT0lEMjJiSFZtVGJqNVlfNElFQlBB?oc=5",
+      "source": "The Independent",
+      "published": "2026-12-22T15:38:00+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Ex-Trump Adviser Shreds 'Self-Dealing' Admin Over Red Cross HQ Deal - Yahoo News Singapore",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YZVdLV3JMMUdkcGxBNm9qbnRhZ09sbE9uaXU1ZHVScFE4Q2swUzBsWG1scVlQVEpnR2hWT0M4VXlsNVI4b1Y2MzVYYmZ1eEgydDY3b1NJbVlxTEo4QU5idGc2MXN1UW91RGo2ZVQ4SlR2dlVLRXNLbw?oc=5",
+      "source": "Yahoo News Singapore",
+      "published": "2026-12-22T15:30:51+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Robinhood CEO Vlad Tenev calls Trump Accounts the new American Dream - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2RWZ6b29ZNmpSeHpnRGdVOVFSYmQ4Qkw3VmdIU0ZoRXdtQV84Y0dBWFhMV0wyc3VUYi1ES2JpOFViY2xmVjBlRHoyOGRIRy1UM2dJWFdYR1JBbDlielozcjV1UDg2ODNDZ1B4aWRjb3E5aG5vZzJTc2l6SWswZw?oc=5",
+      "source": "Crypto Briefing",
+      "published": "2026-12-22T15:22:47+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "US House passes chip export control bill 331-0, sending it to Trump - Cryptopolitan",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IWWJHMDRnU2JHZDZfZ0h2enVKdkFDRlNsVGY4NEtCcTFCWkNjWG5lOXNmY2FZYjVtVVpGUnlxbmY2eTEwcFJpUDNWWkZlY0VmdzB3RDFmakpqRTl1ZnkwdUwtNEVXWUs5dE9VZ2l6dTR3aEIxRDRhdDhR?oc=5",
+      "source": "Cryptopolitan",
+      "published": "2026-12-22T14:45:37+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "\"Staggering corruption\": US government strikes deal to sell part of Red Cross headquarters site to Trump museum - Le Temps",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeUN0TWZYQkRBYkh6QVZBT2s5M3hhVWROREp0M3JsZERPRE00WFlRSTBKTXdDNWNsUWFUazVlYl9JYXRKSHdHMTNyUjRTOUhkMTJUcmVENWVreGRhdXo4SW8yZXlUSmlPRmNBMmRIV1VlVzItRDNrR2ZZZTRfa05ZMFdNWGEzVzBGdUEzeTZqNGlMZWw3WVVfNUd6alNBdDhoVWZzZ2ZOYkNYSFU0VFo5ZzFqTHhWNU1mREMtT2YxOWR2ZjVkQUdNOV93UnplbzNqbjhOVVhuRVdMSDN2a0RfcnJXWQ?oc=5",
+      "source": "Le Temps",
+      "published": "2026-12-22T13:48:39+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "A single day just laid Trump\u2019s corruption bare - AlterNet",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wUXhQX0tSaG5JdGEzdVE0a2M2cmJ4S0FLQldqWnVZelRDMDlVdWFUN0ZuRUxtb0FDc1BrMTBUd0xGbVNDVDdkT0toQ0t1eXFSWllnSUtoanF3cHdaNEdEZ0NYMA?oc=5",
+      "source": "AlterNet",
+      "published": "2026-12-22T13:10:00+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Republicans Must Speak Up About Trump-Era Corruption - National Review",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ycGROTExSaEdYaDRTTEdBbE9tTlUxMEJCOHNJWWpxUHMwTEMwNUdlS3lFcGF6MUlfTVJRcHM1U1A4YkpJb19GbVBzY21PRTdPNExLS3k4cDFRbE1SWTg1cGFRUDFuZ0E4NnBIZS1WYWVBdw?oc=5",
+      "source": "National Review",
+      "published": "2026-12-22T13:08:45+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Elon Musk\u2019s SpaceX Shares Hit Trump Accounts: What the Fine Print Means - The Crypto Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlVmOVJMTnZBUk05SV9WUnA1Zy10TTRHeVBjNnZWV1BpT1ZrNTNESEZXX3FxZ1kta2sySW5hVlhOR3owdmpsX0VTdmF2dmc3NVg3c3p3YjYtRTVCbkJrS1VvWGFRVGVpRERaVFhEUnNtSk1SMFh4dFJYSWJwcnB2X01UN0s4bXJsX1p0NG1nVWlfczhrN2E5X2FMN3JoZktvMVR3SmRITVBYVkVj?oc=5",
+      "source": "The Crypto Times",
+      "published": "2026-12-22T12:55:59+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Trump\u2019s Brazen Corruption Won\u2019t Take a Holiday - Zeteo | Substack",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KVHFYbHNBdlc2aWNlcjV4b1RMQXJlT2pGZzBmYTl2OVhnbkxad2xWQzFTcmo1YkNPUVdTYndlYWRkZEJsUWhVTEZKLXJyanhYWGllRURZWVctMS0xaldvSkRYNUs?oc=5",
+      "source": "Zeteo | Substack",
+      "published": "2026-12-22T12:25:57+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Former Trump adviser 'gobsmacked' by president\u2019s 'self-dealing' - AlterNet",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12aTFwRm1zeC05SW94TWowS1d2dFJ4Q29yUHZ3bjVRamEzcUVyVndCNVZsQ1VfWGlkWmFhY0FRUXhKSERZeEZlTEZiRk5kYjVCV0FscFktbW02QQ?oc=5",
+      "source": "AlterNet",
+      "published": "2026-12-22T12:05:00+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Jeffries Calls Trump Library Foundation's $25M Red Cross HQ Deal 'The Classic Definition of Corrupt Self-Dealing' - International Business Times UK",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd0FYYjM1UHJOdUlURWNGc1RDNnBDdzNYaW01OVpZVFRQaE5hd2oyVWg0eTA1czhubHFyNXhJOVRvT0dhWVlxVVkwNVpieUpPQTJ0NVdOWXZBS3VQenNidUc0bURLN1QtcXYxVkdWVnZBNml3VHRpZXdBTmNxU3JtZ1EzYw?oc=5",
+      "source": "International Business Times UK",
+      "published": "2026-12-22T11:49:42+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Trump Faces 'Self-Dealing' Criticism Over Proposed $25 Million Red Cross HQ Sale to His Library Foundation - International Business Times UK",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2ZiamRBZlgxVXcxXzBETDQxZk04NkhtRW1oVFBTR285MEpnRFd6Y1d1WVBKTEdhRFk5emtpMEFIWVdQVzhmYkFfWlJ2QkdJSFVETG56QWxsT3NwYm5mRURoamNNWUkyQlVtWEY1LWtCd0lfWGE4ZVF4NkI0cDdLTW1wQkthTTJSNzVJbFNLYXVCSVE3bzdVZHYyd3B1MWNYcm9kN0N2RnBjZnpDSGkwdFBkN3FFcUdLZF9PT3pkWUM?oc=5",
+      "source": "International Business Times UK",
+      "published": "2026-12-22T11:46:07+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Trump accused of corrupt self-dealing over reported $25 million deal - Dagens.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSWhmZUREOGxoeDg0UEQ3WlNTczY0bnBoWWV1Sy0teUp1R3B5LUtHWnM1dlctVHZjUXJXZFRzUnJlTTludmkwZnJ3aVptNUhQS1doWDNiWmdqbzBScU53Rm9vWDh6NEFkeGkyMmpWY25lU3oxWTBrREpUa1dSUThvb0haNGo2Sl9wNi1zNE5sMWY0M2VpRU1QWHcxOA?oc=5",
+      "source": "Dagens.com",
+      "published": "2026-12-22T11:36:03+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Column: Trump supporters must address his cronyism and corruption - The Morning Sun",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTzBwWldMOTF5V0d0MkpENzdPNUxjQUhrejB1b0tURDdJQnM1TWlCSHZOY0lBX0xvSU9FSGNiYzcxWWVFVm1hRUV0Nkd0aHlvbTBCckFKd2EyVVdjTUFpcGxJUlhlQTFNcFVDLWV4Wm9IejRaQm1EbXVhTW15YmV1TGoyVnR2ZXpHdnRlbUJwZnFtWS1zaUxxNWxOanFIQ1lFbU1OM3NONTlhdw?oc=5",
+      "source": "The Morning Sun",
+      "published": "2026-12-22T11:00:51+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "DEATH BETS Act Awaits Trump's Signature After House Votes to Bar War and Death Contracts - unchainedcrypto.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWTEwTzE4YzFiRkp1TlowejcxY2VGelpTUVpaUWk1U3FIZ3l4VUZxTldCcFpIWVVzVmVaa001bEV0X2FLcHBYMEVPYmVKVi1fM25iOTRTdTVtT2FzbEtfRXFvc1I4WnhQMUVCY0pBVC1wNUJwUUFFV2o5OG5PNWNOM3NBZk9RM1FrZE9xRUduTC1URHc0QVc1WWNuQ3BFeWNUQ2Nnb0dvc2h2aU1uVGlONEVMOFdIMkE?oc=5",
+      "source": "unchainedcrypto.com",
+      "published": "2026-12-22T09:15:00+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "'Self-dealing' Trump blasted for 'villainous move' as Red Cross HQ is sold for knock-down price - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPamFOVEszT0hrSldCQWV2NHdMRnNIOVEzY01kYnpaY0lGZ3BYQVNFb25OdXl1bmdjNm9oRTg4Z3F6SzdJVEphMWZSdVlLaUZHWUxHZjMzUWlBbDFXLWw4WFZidVdteXI1ZElVWlU3VTlvTkV1WHVaY2VhczhrcEhSNGVTTnprMERG?oc=5",
+      "source": "AOL.com",
+      "published": "2026-12-22T08:11:39+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Trump\u2019s Latest Deal Sparks a Firestorm of Corruption Allegations as Details of His Family\u2019s Backroom Arrangement Leak - Atlanta Black Star",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmdmYkpYUlc1aUJXMHphWVh4N0JOdDY2YXd1Znh0VmJSRzhlcmN0SW83TEpkRGdYT3VEamhzM3VCUVBHMmtabGRmdEhOOHRPOFBfYk9kRjBzMlc1aDIzV1JQNEQ4UVk4aVhXSFhoWHhTTGJ0bkRUd1RUelJBOTRxODRwcW44ZGVCWnc4WUxPTXBXYkF5MHBLb0g3aHZqYnhHdi1KUklRUy1WZUZZa1E?oc=5",
+      "source": "Atlanta Black Star",
+      "published": "2026-12-22T08:06:34+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Jeffries accuses Trump administration of 'corrupt self-dealing' over reported $25m property sale - The Express Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcXQ1ZFRpcEhfM2w4TmQwUG5TenBXMndNZ3FLZmpMc3dld1Z5UzRsZ2xkWDkyYWtMNTJOcFRBMDUtcjd0eHJ4Y1RpTmw5WWpmOTNWdEtfWU9oR3RYRXBmMXdoZEhFT0IxVXJQb2RaX2N3NVowWXVqbFpXR3FEZ2xSSDUxOUJMSDQwSXlRSEdlY2llQXFKVFg2M0hhZjhuU1M2aW8tQllTVk4ycW1oWWRyVlNYNEJFU3I4akgweFZNcE5nc1pJZC13c0J3?oc=5",
+      "source": "The Express Tribune",
+      "published": "2026-12-22T07:30:41+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Kristi Noem Under Fire as $1.4 Billion In DHS Contracts Flowed To Trump Ally\u2019s Firms - Foreign Policy Journal",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLWpObU5heWlyQnBobHVmUGQ1YmJkRjA2TWN5azhBcWloaWxNcXhIVGp1WHJ0d01NTEFabGMwWmRwUGM4RXpHckFVSjI5LVpGWmZ2cElkcnBBSlpCcWFxbTJyM0pVb2JiRkxDZUlOcy1jaHNLWkVQeTBBSFZTWDNJSG9FZWxjb3V5TGdLN0I0T3FFLXhrVkZGTXlnOUllU21kTWp1Ui1nUlVfcnpELVpYcks5X1pGSDlLejd3UTRHRUJzbjU3NXJmWFVuSQ?oc=5",
+      "source": "Foreign Policy Journal",
+      "published": "2026-12-22T07:22:51+00:00",
+      "query": "Trump \"no-bid\" OR emolument OR \"pay to play\""
+    },
+    {
+      "title": "Jeffries accuses Trump administration of \u2018corrupt self-dealing\u2019 over reported $25M sale - Yeni Safak English",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeDFfRnJkNUNfazdvbTNObkRDWDJKN1lKQkpCY01PZW5IUG1JQkFmcERRU0VUeTMxN2p1eEtNczhzWUlFLVBaNzFlaFZJdlQ0N2ZqcVdMa2NsNE40SDlIT05TZFpBZXgxbzVCR2QzUHg0RHJCYVU1c1kwWU5lV2tpTS0tbXhOZEl6dmdKQ0RvUTBKR3dSd0FHNnZFUXJDZjk4dWRYNVI5d2JRcGVWbHYzX0RPbXIwaWhHZnNsV0xaNk8?oc=5",
+      "source": "Yeni Safak English",
+      "published": "2026-12-22T07:21:52+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Jeffries accuses Trump administration of 'corrupt self-dealing' over reported $25M property sale - Anadolu Ajans\u0131",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbFdhLW54UHBaRGQ4QVpWdV9SMDRvWFRYeXRPWXhKdzBEZVBWY0lrVXBOWDVodzlzRDNlMUtiQ1BJV3V1TVJlNGw5LUt6Ti10MkNoTXFoelZscjNuV1lyYnRkTjhfN2VmR2RvMlFISFBKNnhLeE1iaWIxVVdfZVdZeS1sbXVwaW40S3k2enM3X3pCcVMxdUxCa1J0c0FzNzdRNklYcjBXeGs1ZE82MHh5aVpaMnJnQTZrTkwtenRhT3JyQjlQZzYwWF9NNlllUXli?oc=5",
+      "source": "Anadolu Ajans\u0131",
+      "published": "2026-12-22T04:29:04+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-22T04:21:34+00:00",
+      "query": "site:reuters.com Trump investigation"
+    },
+    {
+      "title": "Trump PNG corruption clip is an AI fake - www.aap.com.au",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zVGlPNmxSTFI1RXR3Ykd1WW5fN0dYcm81OHoxWVlfWlBRUTlGRlZGTlRsd0JsZkF5Rm50N1BTSU1wY1hqODBrMkQ3U29teTB6anRuQjdKQjhDQ290X05JWlY1Z1ZQdE1QY0dDMmg3R0V0MGhnekU1eU9yeVFfZw?oc=5",
+      "source": "www.aap.com.au",
+      "published": "2026-12-22T04:08:56+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Rep. James Walkinshaw (D-VA11) on Trump's Red Cross HQ Deal: \"The corruption is staggering...This will not stand and those responsible...will be held accountable.\" - Blue Virginia",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNWEM2c080bC13OEwxd1U4LVJyenJ2RHczamxNYXNad1hnYnhIaDkxUWJEc245ZjE1THJDRzd3dWJUbVNPcWRiSHZPZm1tQ3VscVM3T2JTZG1MV1VaQU1KNzFhOVJPN3JhclRWWUd5dlBBcUs5ZWgxQXlvNnpHQ2JEUnJGNVRiNFlRQWNnNHgtRUZlbTg2aDVQSi1PNlRyMGgtNnYzQkRrQkZFTFRpRTJVTzR2cFo5S0F3Q29Yd2lzNG56ZkJKRDg3SDBvUVBRS2YxUTBrZjBIbUhTWWZ2UXJWc3ZsRGpLNFFnTUJSSFpEekI2N3B6V0pTRlMwaFkxRVJ4MEM3V25VMm5CdWt1NHlHYnNn?oc=5",
+      "source": "Blue Virginia",
+      "published": "2026-12-22T01:29:04+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Trump Tariff Hits 100% on Coal as Bitcoin Falls Below $45K - Coin Edition",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeUxXdXR1aVlTSmt6S3JFM2dUM0RFVGVPLW9XZTBmWVpDb3RoQXhQS0RjR1YzaDBFR2ROTGlhdzdTSHF3cVNhT1piVEJIbDhxem9rRmpzRWFLejhWWEFMcGY1ZE5WYVhJdEdhQ1RBYk82cVNJZUh1ang2TXlXekZQbmx3WENWbVBw?oc=5",
+      "source": "Coin Edition",
+      "published": "2026-12-22T00:22:48+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Trump imposes 100% tariff on US anthracite coal imports - PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQkxNM0ZFQ1dZTm9EX3I3NHFyNWRhV0pzbHdFRDRQTGtUaVBaWVNRVElwaURZWDA5ZEpmWnhOSDdVWkJkSFBmQ1o1b0ZUSDBMLUJoRVY4OEJzd3NfWjlRdnowZXZuWnE4aGE2dmFjSzFNVEYzZFRzVDAtRUZVbXRYYjNZMnloWmpp?oc=5",
+      "source": "PrimeXBT",
+      "published": "2026-12-21T23:02:43+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "DEATH BETS Act Heads to Trump With War and Death Bets in Its Sights - The Crypto Times",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVnlzMy1BRmF1TnNjNFM3OFNSeE1WWDRBQVJNUlVBcFlUR2t6dFQwRUtWbDh1RUpGTTBtd19PcWM4aGhIdmVobUZJaWRaNktrUkZRNl9Gb0hSam5oakhBQnlZb2s4a1U4S2NDRW1ydGlNVUxQS3R2TWhia3NNbUtKd1o4anBrMThZaHZ6cXh1N2o5aC1sMnBUbkNyTWFtV1RucDJ6MHotR1VxUQ?oc=5",
+      "source": "The Crypto Times",
+      "published": "2026-12-21T20:39:46+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Congress Passes DEATH BETS Act, Sending Prediction Market Ban on War and Assassination Contracts to Trump - DeFi Rate",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwYm81U1pfRk42QXJiY0pLSzJXM2pncVhBVlljaG1rcEFYdzJZbHRjQnEtWlVGdTI1TDVyLW9QYU1LWHZxbzZKSVZWX1h4Q0JGekZyV3ZYTjBibTE2Q24yOXlTVG92TW93LTVFQUdQbHZxQ0JXUjdB?oc=5",
+      "source": "DeFi Rate",
+      "published": "2026-12-21T20:35:07+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Mike Johnson denies Trump's corruption - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMFRlZUVHdjFXNUdHbEtsbXR2MV96TnFQb2p3bFdaaHFublBWQTU1eGRzWGRQNUVwcDRMd1AyQkk2TTUxNFdydUZ2MzM5RW5yZDNaS0tmZlFUbFNTYVlnRF9WcXlYdHlZUGtEcnVFV3kzVnJRZGs4VnVOeUVjNURLTTdISXlHeHlWcERMS1g3YTlZNHNHd245LQ?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-21T20:31:22+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Prediction markets face new US ban as Congress sends death bets bill to Trump - Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6b3dUS3BPNlBsbWdRMDBqV2VNT25Pd01kNmZDMWZkZG42aHlOUXpzVUdaWkV2MUwtUlZuLVM4YzItcy1oa2ZSbl9WWGdsMjJDYVpYQnJnc1NscTIzYUlxc2RRY0VyOTh2M3NRd2ktX1JhdkpNWEpBcA?oc=5",
+      "source": "Crypto News",
+      "published": "2026-12-21T20:11:04+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Eric Trump\u2019s nonprofit kids-cancer charity paid Trump\u2019s Mar-a-Lago $232,000 last year - Irish Star",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMlRKTHJ1R3c3R2t2bHhEWlpsYVVUcE1tSjlSOHZHSUlsYmVZX2dTcXR2WXdSdGY1dFlvSERGYzdqMTJaYWxFbTdGbHVIZzB5Z1NOOE5FdENMT3RmLWVPazRwMVJHOXFJaW5Ya2pjQ1dUTnJKRWh5S0Z4OTdMQUs4UE5YQS12TnlWRWfSAY8BQVVfeXFMTUZGdnBhLTBJa0wzdFpNcDV0UDRILVpHeFJUX1JNby1PQkNTUmpWSlY2dW0zUElYVDNQLUxWcUZtbERLMWdVenR5eUVwU0pfVmhXSU4ybnJGVDg5R2JQbEpPRURQaHJidWRrV3VzU3VQNGRJUkEtU3U1VGRVdXNtbXpPa3hnUlBYTm1HcFktSkU?oc=5",
+      "source": "Irish Star",
+      "published": "2026-12-21T19:51:00+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Mike Johnson reportedly distances himself from questions about Trump family\u2019s business dealings amid corruption allegations - primetimer.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPS2xCT3EzSEFNT2U3dnRyUTZzZlhicnpyaWRqS2Zld2N1UGpjaTB4VlQwM0h0anpwZTlQeGRJYWJ3aDBQU2VoN1M2R01LQkdiejFaajlEb3Zjcmp0NFlhN1FJU0tKaEtxMkhPV280eldXSEMwdkVQaHVZQ3JmLWZ0cEplUl9saWlwNUstMFhyaGhYOEtoZHdVckR2a201SlpWUUcwejVNeUllSE1PbDVVZ0tHcTJETGhiN0VpMGVidS1QZVlDOFdxNEVJaGNaLUtqdXZHS0tiVXROQy1EODFmaFZKYjktS3p0WWs4?oc=5",
+      "source": "primetimer.com",
+      "published": "2026-12-21T18:36:00+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
+    {
+      "title": "Sen. Schiff leads probe into Freedom250, the America birthday group offering access to Trump for donations - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd2lSai1Kb3pfZnhhUmxEM3h6aUs5VThIRW5NMmpfTGdTQy1OampyX21SX1RyMjhEN2tacHJXQ0lkMlREbXdjVG8yTVI4cVF3dkZDOG9MUW0wcnRTcmR2WW9mOVlUTzhWMWl3eXdhRHVWWmE2S1JMZng1OGpPQ3VOQXctc3dXSmpONHQ2TUF5cXd2Qm9vMkgtYVE1QW9hdWVmUDFIMVZHMNIBrAFBVV95cUxQM0VlblN2Y2docWQwWE14ODFaaFlyaWU4TEZDaUU5Q2hXTkxuSVREdGVjb3RDOHJiYmlrY29yRzJYbVBTUUdfSFZkbl9zNVg0TjJlWTBHVUtMNnR3M09Ya3VYTFhtcGRHVDQ4cjRFd0cxaFg4Sy1FOF84MFdCS0d4bGtndjhzZTFDQlp1dng2YldtMzY2OE03UllRN2ppNWZpVEwzN1E2b2xsdW5Z?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-21T17:19:14+00:00",
+      "query": "Trump \"no-bid\" OR emolument OR \"pay to play\""
+    },
+    {
+      "title": "The DOJ is examining deals tied to Trump\u2019s failing $2 billion self-deportation program and a $464 million plane purchase, sources say, in its Lewandowski investigation - AOL.ca",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vWDZjWURxYXNuMTl2UEFfRUtYVjN1alhUdGh2d2N3a1Jtbi1zNWRlNFU3LVFPbzUyb3FuZkpHM0tqSVZYbFhYNXRlOHpiTW1JdjBrQ0J1Q0NzVEMwY0hDR3lxN2lsWktBTWRqeXE2SVZ1amlhR0RBdXNvTlJUdw?oc=5",
+      "source": "AOL.ca",
+      "published": "2026-12-21T15:41:25+00:00",
+      "query": "Trump \"no-bid\" OR emolument OR \"pay to play\""
+    },
+    {
+      "title": "SpaceX Stock Reaches 9.2 Million Kids as Trump Accounts Expand - BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEVUh4V1hXMFl4NnNJZnpVc2d4NW9fOV8xZktUMG91Vi1zRzJfS0NvcXZseXRlZndxUzNhY3JuVjI0UXdudVZtWjBfTVNuYnBmdkFBR2JVdVhNVlF4U2FPRHVEZFhzU2lIX256Vw?oc=5",
+      "source": "BeInCrypto",
+      "published": "2026-12-21T10:22:57+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "CNN\u2019s Jake Tapper questions House Speaker Mike Johnson about Trump\u2019s reported billion-dollar crypto earnings. \u2018It\u2019s a narrative produced by Democrats\u2019 - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPUkMxTl91anpWM2lBdkl2aHlWY0JTVV9DQXhPd3B2TExxX3FKc0VzSFJoUWYxbUpZbkdUWnVTOWQybkpmdFZxVnk2Yl9Sam9tRWF4QUJJMTZrTGN6R1dDbko3OHU3dDh4LXRfN2ZWU2tIY3lpY3ZKdllXa0x3UGhNakdVb1BHSk5MQmxhYldZR1d6bjktbGItZG1ta25tZXFXTmF4SVh2MFF1bGxnQkF2bzA1QWNkYVBmZUV2cUxkSVVWUkxIZjh5NUFWRDh2YVBwVklrZVdTVUZaOGh6Smo1Z05hVnBKWkU3UEtXWXY1RzRjOWJ1QVllSmxPWEVXR0ZocHlDcnFzeTNPWDVLRlpBc2FsWV91YTB4dmZ0dWw5SFFQMElQVmY1TA?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-21T09:25:18+00:00",
+      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
+    },
+    {
+      "title": "Cost of living, corruption top issues and voters deeply unhappy with Trump: Early election takeaways - ABC15 Arizona",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMlY5OE5ia0k5ZlJGQjNKRTlrM3pSU0RZYkR3eWRrMmRTMFNJOVFfa09Yc1FvZFNrVFdYQjhvb0FSMlNxd1JvcFFHUTAwR1MwejVCWG5LdlBVTEN6Tk9zeFdZcUs4LUFyQ1FXeUV2dHJYUTVlNV9HdGNBM3F2c0xScE5WajNwdWFieXdqUGpnbXh2QmlBYXVYQWdLNklyOENCTjNCekhpT3Azb1JCZUtlalB6Qmk1bnN6Rzk5SkhNczlpU2V3STFTM1dJVXlRUQ?oc=5",
+      "source": "ABC15 Arizona",
+      "published": "2026-12-20T22:24:55+00:00",
+      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
+    },
     {
       "title": "Oversight Dem Rep. Subramanyam slams GOP allowing Trump's corruption: 'Willful ignorance' - MS NOW",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQUF1Z0c3bmxmZ3FPWnVZb3lsWlZ5Si1HS0xVa3lfZ2lCbUhyMTM5TG9fRlhKSWNVMzg2RHh1eEpvZU81MGszcHk1RUIxVnNuX0xZYWZRcGNJb0hGS2d1SHNTenRqX0ZNUGpkMllSTU9QWDlFTnRyd2pVdVdkOHV0Um4xWmEzM3NRYUxQT0M5OWpmZWVsbUxERVh3b0ZQVlc2dS12Z25wbHJWVEVTYWVDLWFZQ0FtWFh3RTlwbzZGeFc0LXRvTmZUZUxSOTFaLVBCNWZWSDVoRkFMYTBCOGMydDZZb3c2SkR2QXRqVXlXOEI?oc=5",
@@ -1834,286 +2114,6 @@
       "source": "CBS News",
       "published": "2026-12-14T23:44:00+00:00",
       "query": "Trump \"no-bid\" OR emolument OR \"pay to play\""
-    },
-    {
-      "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk90b1hkNFowQkdCTHZrMmx0aEc0SWNMNGFoekhnYk1ZSTBWMjlDWlNEMDZXYngxREhIZTl4QURtRnEtYVBWTDQ0aE1RMzF5TkxiMkVLWUxNZHJ1a3RKdDNqcFVSVmsyZGFSSS1GUWxpbGhiUmR4X2dRMnZZYmk0UlcwNTk2RU90SjRhbVkwTWxMWS1uR2plbkh1MWUxd1hOaU1Db01ELWFpUmQ0b3l0MDctcHM?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-14T21:06:00+00:00",
-      "query": "site:reuters.com Trump investigation"
-    },
-    {
-      "title": "DJT Stock Quote Price and Forecast - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPalpkdGlzWVpPOU5CYVZoRUk2MEhOUS1ZM1VKM1VnNmotRHctbmFfUXlna3hUeHJqbWwyNVRpbW9acXIzU3hTX1Q5QWIyOEU?oc=5",
-      "source": "CNN",
-      "published": "2026-12-14T20:39:23+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "'FASTEST WAY TO HIS HEART IS THROUGH HIS WALLET': Trump called out for G20 'corruption' - MS NOW",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkFCMFRzeE9rUjJWdTAxREF1b245T0tjWm5VT0dRVGJNXzhzWGJhaVVoSkdPb0RRTXU5Q0tKclI0Ui1XSkVYU2xScjAwRjMzVkhhcy1XOHl1V3Vkd0tLaHZ1eG5jZE1raURRczJEZkVsclY5LUN1d2xtYzZpRHIwTFdSZjQxa2RFM2dnWm5QcXE2bE9DSFlDbmRxZjJscHVCUFJlX2RfeTNIT2xXZlBvNWhzWFVzVnd5ZlRRTDlsandHMWVUaXdKYVZZa2JEaTBB?oc=5",
-      "source": "MS NOW",
-      "published": "2026-12-16T04:27:31+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "G20: Trump on Ukraine, AI 'guardrails' and corruption accusations - Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT2NvWHpTcXhsV1NRdlBIUG1Gb3RydXNhN2tvdG4wcWZtZUdTaVRJZ29sZzMxS3V3TzhDdWpoOGo0dFpNTmlzeVZEajQwRlE3QmVZVGkzZGhvd0dqcF9WdzM0QzZWMFFBejhmNGdvWTAxZ004ZHhDbXVKNlB2Z2Vaci01MTNzZHFtakJrNUhRZmxxWUl6SElsR0FDaFV5ejNwM3NBSEYyR2NiaVFtcHpiNW5SRGlwY0t3WHJSdngtV0hyZ2tkM0dFX3haUjBaN3Nj?oc=5",
-      "source": "Le Monde.fr",
-      "published": "2026-12-16T04:10:33+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "\u201cListen to me, there is no corruption from me\u201d : Trump rages at G20 - SMH.com.au",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWktqTnI3MEZWRm1GajBJS3E5ZkhzYWxsNVZWMWlNWm5KWjJqbDdaYUY5emdaeHJPd083R1FwWC1ESW80Nlc5Y2F1X2IzV2dIMUFkMVltaUNwczdPNkZSYjhfUGZjUEs0UHczQmZUQkhERFVlZlVCYmlWN1Q0czdqSHNqVThiLVNBZGpmNE1FcjZNYUQ2WkFSLXBfOW14UkFRMG9wdzNEOThhc3E3M2dfb0pn?oc=5",
-      "source": "SMH.com.au",
-      "published": "2026-12-16T03:58:24+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "\u201cYou\u2019re a corrupt person\u201d: Trump blasts Kaitlan Collins as \u201cfake news\u201d as he denies corruption at G20 news conference - Soap Central",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc3NYZXpNemxJUndCbEZJdTFaUlN3Z3hGUm5BeXp0X1hCN1V2UmM4RVNvUjZ4ZUVIam1nZ1ZnR3kwSXFyQmxpd2ZUWlNRa01TV3lWcTZ5SWQzaWpyWGhlZjRWdkpVQklGZl9SMlZ2VlJMU25BMVo3WXdrelhidmEyVFdMckMwQzJQN3czQjJfMlJzVGJfU3dHY1RuVUpxQ3AweDhpZUtlSDZnZHJoX01sbWt1QzdfNDdRenU4NUVOLTRqaG9ZN1ZCQ1EyS19xZnJCeVVwdDctUQ?oc=5",
-      "source": "Soap Central",
-      "published": "2026-12-16T03:48:14+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Kaitlan Collins pushes Trump on corruption concerns - CNN",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSzJ0TzMwdkVzay1kbXJuSGRzMFlzeW43aVhhYURHamNhZExBb2d6a21pU00zbFZlZUc3TmloQVVSZlVFblhQZkxJREstVEd3S3ZPQTN1WTlfdU9oS1JqVmJ5N3dUaHRFTXRrTDBkRDBlQnNhbk5pWGo3REJHM1laWGRFcEk4R2V4Sl8zTUVnZlBrMy01TnFaMk9RTFUxUXMxWnRKMkpGNTJobjM2bmZRcmc4UTdGQmlENGlmYTVhaHo?oc=5",
-      "source": "CNN",
-      "published": "2026-12-16T03:40:51+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump Rips Into Kaitlan Collins Over G20 \u2018Corruption\u2019 Question - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVWthV0dsbkhVOW1KcC1mYlc5VGtNcUFuY3RnZVNVcXNmNTZvdW9qcWwxQmdhRFk4VkhWLXJRQWQ5QzlKWGtqbHlsa1NEQU1XSmJ5bjBQTDhTdkwyV2dZR0dBcThpQTFyMVpLczJMeXQ2Vzl4aFhrcWQ5am5jelVDajNnZ0ZSdTBDRTZ3V21fWUctenY0aDd3N2JR?oc=5",
-      "source": "Newsweek",
-      "published": "2026-12-16T03:38:00+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump calls CNN's Kaitlan Collins 'corrupt' after she asks about corruption at the G20 in Doral - Nacionale",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNmVibWs4NW5ONnYwSjhEdGtwQ1BVU2hwckdwcUxHYTAwYWE2ajgwWUZnRUs2ODd0VWloeTNmWDhvbmdaMHR3S2VaQ3hIN1ZMLWFINjg3V3BEbGFrNWVvTzczSTFBMDQwZUpDcjBOX29xeGc1elVWY0hIVF9uajhrM3lFNlEtZXFqcDB6bFU3N0doWnR5ZGV3dTAwOHVZWEkyUG5TVWVCQjJ3WUp4anc?oc=5",
-      "source": "Nacionale",
-      "published": "2026-12-16T03:36:15+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "United States President Donald Trump told reporters on Tuesday, December 15, 2026, that he is not a corrupt person after hosting the G20 summit in Miami.\n\nTrump said, \"There's no corruption from me,\" during an exchange with CNN anchor Kaitlan Collins over voter concerns about corruption in the November 2026 midterm elections.\n\nTrump told Collins, \"You're a crooked reporter,\" and added, \"We have a very corrupt press.\"\n\nHis remarks came after the Republican Party lost control of Congress in the November 2026 midterm elections.\n\nControl of Congress gives the Democratic Party power to block Trump's agenda and investigate alleged corruption during the final two years of his term.\n\nDemocrats announced plans for investigations into Trump officials and his business interests when they assume control of Congress in January 2027.\n\nHouse Oversight Committee top Democrat Robert Garcia earlier sent letters warning Trump family members and senior administration officials to preserve documents for pr - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTTRGa1dfZ3RNTWlpbHJNU3B3dm5FcW1vMG9lbmJ6SE8zWFgwMHl3MFNwSkJVSjRSWl9Vc2N1SHJSN0FIZEh4SmRnZ2hQM21rc3FGbmg1UXRCMkw3MWtpbUE4eFAyNTlJclBIUW9vcEdHUzhFMVRuZ1NTZ29FUXJLYXc3UUVUdzhqRmoyQU5oQjFZUHBaNUZqTm8tazJlY1V2Vktvd2EwUzItX3k3amZsQlZTMjIxMGxqU3gta29URHZnejlncnVwZFBsTml2dEtockhOVEYyQmJIamgybUE?oc=5",
-      "source": "Facebook",
-      "published": "2026-12-16T03:31:00+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump Snarls at Kaitlan Collins Over Corruption Question at G20 Summit: \u2018Listen to Me!\u2019 - TheWrap",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWVRpb0ZodkRaMlNmOFRlbHZweWxLZnNwcDVJSmdGOFMzOWZ5anJYNVdVaUZiMDBSbFRNR2JieGtMcDhsQVk2YWI0OXZqT0duVUFZMGxaXzJvVEJmQXdiNWpucEwxNEc3Q3loY1YxcDBhWk1YaTFWZmJpNS1DUl8zZ05rV2lIdUlrdzVhQngwWHNXVDR4YXpjemZjOTFlRWlBSTVyWV9lTFh1eDVqRVNyNUdOSE9VQWhKZkxsd2Z0N2l6VU91VEtxSFFhdnZrQQ?oc=5",
-      "source": "TheWrap",
-      "published": "2026-12-16T03:22:38+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump lashes out at CNN reporter at G20 after questions about 'corruption' in White House - MEAWW News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWdUSkNROXBFc0Q2N194dE9UaTFLUzVvd0xGSW1WN2FmcWwyUDVQTUtuaXc2WmVIbDVIdEZMc3dSd2ZtenFCRGRoVC15S1Q3Y3VmdjhGb0FzMFliUlM1b1NFMEpfaE50dmJPM0t3NjdzYWoyZVNzYVpTN21zeFhYeWRwTnJvTmNjanN4T0QtUlZ6Q1VzMnYxTklWQjN3UHFxclFCSVFCYVYyMUVKdE9R?oc=5",
-      "source": "MEAWW News",
-      "published": "2026-12-16T03:18:37+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "'Listen to me. You are a corrupt person': Trump clashes with CNN reporter over corruption allegations | WATCH - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vSTE2WXZaLUVzNEZMa1VCSmZTcDc0aUh1THhUeWZraGdtTExJZUtLVThndEZhTTR3X3VGRHU2VjJqeFFBY0JObFYwZEtZcGFhQll3?oc=5",
-      "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-      "published": "2026-12-16T03:00:52+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "G20: Trump Denies Corruption in Clash with CNN Reporter - Tempo.co English",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeXBNU1B6SHFJTlZTc3NXWWl3T2FzYnJCU1IwTnlfQ2R2YmVtN0JwZTctcUxHZmJkTkRXY3U0YzVfQVFJeXBXUDJmaGxmSC0zdGVlUDN2OGhzZy0weDZwTzNSeDNGQjJHcnR1WGhWT1ByU0NVSEp1blo1RTVfa21CX2ZTQ1NEZmZOT096TGlncGk?oc=5",
-      "source": "Tempo.co English",
-      "published": "2026-12-16T02:52:34+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Kaitlan Collins: Trump shouts down CNN reporter over G20 corruption - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pNWtjRlI1ckxkdEQ5U01ucncwLWhadkpfMFJldHRFZ3pZbGxOWDY0T2tpLWg0SzBPNWhabDN0RXEtbEllT050bUtVQjk5eWZCQzRj?oc=5",
-      "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-      "published": "2026-12-16T02:50:07+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Democrats to investigate Trump for alleged pardon abuses, pay-to-play deals - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVdScTVHaWlxTi1MLU1JSURpS2FnMG9mOEJIV0theDFLNFYwT3Zsa1gtQkt0MnRRUzdTM0FMX3VKTlFwYWoxTE5pN0F2X3ZVMVJTQ2d5ZHAzbWpiU1kwS3VYTGM3WVBZdlpEWmVvcFZueEdfY1ZMZzBIZXpkMmt0UmJTR2pkV3Bfd3Z2aElGNTl5RmJpX1NkdnIzdEFYeHFhMGZfeA?oc=5",
-      "source": "Crypto Briefing",
-      "published": "2026-12-16T02:41:39+00:00",
-      "query": "Trump \"no-bid\" OR emolument OR \"pay to play\""
-    },
-    {
-      "title": "Trump Scolds Kaitlan Collins for Asking About Corruption in the Trump Admin.: \u2018Listen to Me ... You\u2019re a Corrupt Person\u2019 - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tZ2dqN1RZdEJRMDI1UndNN2FYcUZzUl9SakJCR2lfSGJYTjdIS3FlLUt2T0JKaGhwSXpz?oc=5",
-      "source": "Howl.Link",
-      "published": "2026-12-16T02:38:16+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "'Rampant corruption': Sen. Adam Schiff SLAMS Trump\u2019s grift summit - Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01V0RqWkVpQS1qbllmTGpsa2lyRmdOUjFBN0RLUndTVExwbkVMampDaVY4SzNkX1ZxRHJpUVFhcE95UFZQdDBQZ3I3c3NBeEZDRm9LcURnb3pXdGtDY2NZ0gFcQVVfeXFMUEp3RkZHeWJRRUZRX3NVUjg1RXEtWUYyekR1U002a0VNVXBzeE9aSUdCVzRPcVpjbVc4WGdQUlNGSjg3MXVCS0VOM2FjMnd4TXZIV21RMGtNM1NoeU4?oc=5",
-      "source": "Modern Ghana",
-      "published": "2026-12-16T02:20:00+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Democrats Smell a Rat: Trump's 2025 Disclosure Listed Over 21,000 Trades, and Voters Rank His Administration Their Top Corruption Worry - National Security Journal",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb0ROUWVRTFVnTm5IUEtCb041STd2eDJFSnh0RHM2UjFRclBBbkZMZkM3TklpeEVFZXRHRzVrOXFXNzJIMWVIS2UwZ21UVXBHSXh0RnpjMzRMTkYzY1JjNWZjWjRuRldodDRuVDI2UlZaTV9XMUQtUlk5ZGctTXNKaFA5WlRiTm5PRXJESHdOSHpQenFwTHhDUkk1NGJUaXloVHFVbWpkX2F0ekVqUzJ0Rmh2NGVMZUZaX01oTnk3MzVWa2JHUi00WHp5WFJ2WWxyc3RpYV9KNURLRTNxcnAwWkZVZ1lwY2d2QmR5WTduM0RCRmc1eW1DZXdTZkE?oc=5",
-      "source": "National Security Journal",
-      "published": "2026-12-16T02:09:24+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "\u2018Listen to Me!\u2019: Trump Slams Journalist Asking About Corruption at G20 - The Weekly Times",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPelE4eGpKNi1KMG9Xd0JSQXVfNElzSVp2b2ZuMS1jcUNvbGhueTBGM3ZVUlNKN1JYbnFSVzJjWkoyWEdQaEhNcjUwa09WVHQ3b0VoQ09YVlR1WFNiZjNoTGZFWGNVcEpfQVRBWlc1X0lUVl95TTVBQ1J3WHlUMGZXbkVMRlMycDc5MkZ5WDVaYVJlT2lxWlRRb0ZQM2ZRVnRELXR1a0FESEtnYjlsaHNLbmxmT2hzLXJIcUxYWXZGcUhEM0pUY3BPbXdUMlJkRjYxT29nZ3BZdWZRbG1FYzhNVGZ4aGZiVG1x?oc=5",
-      "source": "The Weekly Times",
-      "published": "2026-12-16T01:47:49+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "\u2018Listen to Me!\u2019: Trump Slams Journalist Asking About Corruption at G20 - The Australian",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcXZZOXp5aHZSeVBDdkNsSUhNakxBXzZIVzZxVk1XTHRpalpVRjdUejJnZ3M4eEtROG80blJMaG5CLUVYQmJ5aXFxYVJsQ05IQ0JtVDlZLW8zRzFNb0hhT3M2aU03cXdCSTZiLWpEZmxONzliMkE0OFVZVEVFdDA3bFhtc1VuWDc3ejNnOXVoM0l6S1FzU3RKVDk0V3dPckpPejhDT0JsRDJvWGFycWdWYWNrUm9Bd1JON2ZrU3VEMEhvYllmM2p3WjJVV0NSX2tYTU12SXV5VC13a0E?oc=5",
-      "source": "The Australian",
-      "published": "2026-12-16T01:47:49+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "\u2018I\u2019m not a corrupt person,\u2019 Trump tells G20 press conference - Newswav",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWUJ5eDJlV3QzQzUyNmxTQXNZMWFQdVc4cFRvbHpWeUNQQVBad0Y5SUJNYkhWZU1DZGZ5TGJ5ZGdzejdwQkFadFlaZE5jbmN5QUU4UXV1elRZYU5ZQmlWb2l0Q09RWVFsYXdaYnFCQnBYQnFxSHM3ZEtvS0xHdXZ5T2UxZ3lROG9HaERGWTFBMkdFeVNzbU56SjFNeUxPQzQ?oc=5",
-      "source": "Newswav",
-      "published": "2026-12-16T01:42:00+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "\ud83d\udea8\ud83c\uddfa\ud83c\uddf8 Trump erupts at CNN reporter over a corruption question Asked whether hosting the G20 at his own properties and foreign leaders staying at his hotels created a conflict, Trump turned on the reporter. \u201cThere\u2019s no corruption from me.\u201d \u201cYou\u2019re a corrupt per - X",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qTlNsMVlMUUQxS0Q2bGZ3Y3JMYkJQb3ozRDhSVzc4cGRYQndwZE9jazNfTnVxQUdKMHlobE9mczJxcG12UWlBRTBLZUJvLXUzaHBFQTFKdmd2OEF1VU84N2VORFg5TS12eVUybg?oc=5",
-      "source": "X",
-      "published": "2026-12-16T01:40:00+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump says \u2018there\u2019s no corruption from me\u2019 when asked about hosting G20 at his resort - The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVERxNVJuc0pFS3hWS3JucVk5d1ZpUWRlWmhSLTAyaXNVWk12eFFxcGFHR1ZJZmFfRWY3c2VxeWpBSERMTXZOX29KcDg3X2d2ZWRsUTJmM0pIUW9KdDUtQkpZQnJ6R1E1N2JWNTFBelJ1WXBDNHRIWmo1WDhFZEtHWUdDekFhRGV5SUNNWk13YmFnZjBaQUJxVjM1RDJQYUE2dlRwclhaLWRIMGJRV1JBM0ZDRVF1SjNyZUFZY0tnQ1BLNDM4aDdDN2Z4QWU?oc=5",
-      "source": "The Seattle Times",
-      "published": "2026-12-16T01:39:39+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump says \u2018there\u2019s no corruption from me\u2019 when asked about hosting G20 at his resort - Toronto Star",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQLU84VWFraEVpRUxSVmlEWGRaWnBRcVhyekFiaHdRbUJHbmI1VEotaDdhZFBILU42Y01kMGlhYmlILU8zOEJXcXR4MzJMcmZTcDhySzlyWkQybUpFWW1jcDNsOUZIN0JKNkJkbmpwbUwzam4wWUxhbjdmdjlHeGd6NTQ3dTcwYU5VYzJZRGxLb3lfdWRDLVkteGZJTXlSclFpaVg0WDFGMjNmVFhkUXNOcHJyMWRmQlpKMlRWYnlDQ0RWR3AwWXRGbXRmVG8xRHRnZVZvWWM3aEFuOE40NkRwRzJhV0ZVTDdtSEJlLWtrQjVfdG44NUZYMU5QUnhhWW5pcS0tSW9VYjU2N2JRd2lB?oc=5",
-      "source": "Toronto Star",
-      "published": "2026-12-16T01:39:12+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Sen. Adam Schiff SLAMS Trump\u2019s grift summit: \u2018Rampant corruption\u2019 - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZUZraE9UZW9WdlcyOGtGOU1kNXkyVEtVWFkyRHplREEyVjR5VTF5c0VrdWdIZlZZcThsRXBYWHRGVTFDS3lBYlRrVmlnOHNLT0ZIajk2QjhycDhFRmFETnlSSl9sUUNlNWV2NnVFT0tkelJQNDBxZVVWNnJlRTVyYnh3?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-16T01:38:00+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump fires back at CNN\u2019s Collins: \u2018You\u2019re a corrupt person\u2019 - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVU9Kc0dBVGoxQnJuaERUY0pseG1EbUpVX3VtTENfbTlQOVNJRHRHLVBYa2pqOWVFSkZVa05oYWVvNWpSQ1ZxUTVLMTd0NmlOTFJ2NzNSaTQ2dm5MWnprV3dsdzh5blh1bVprbVAyUWFIbUZTVlR0TkFfSjFXd2stRUlHOEN4dFpYeDZubmZIWdIBlAFBVV95cUxNYm93TVAxdXU4RWR2ekVfeF85ME9lRDJsY3FSZVZRc2ZpUmtpQURic3BOYnE4VDQ4NXF4TTdWSmh0M2k2aVdzQzZjR1YtbnV6ZFgwRUE2ZFIyMTVHZG42Nm15YlZTRzY5WmxMTl92Wk1IeGdPd2NVdzRuWTZqNlJqQS1PaUNmTmVzcFUwYllweXpfQ1c2?oc=5",
-      "source": "The Hill",
-      "published": "2026-12-16T01:29:00+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Truth Social, Crypto Slump: How Trump Lost $700 Million In 2026 - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbEZBRDZEdWlwcW1iQkRNLTZKS05GV2kzblRXX0hlVXd6QjBkdEV2RjllMFVIdlB3YUVOX21nOWhNb2JiYmxjYWJ6dVAxemlhekFSazNmQWdFazRyZGxiaEIzVzVHdFptcF94ZjV3SXhWazZZWUJ0Zl9fa3RMMjJKLWl3Mm5XSm91SVUxWE1HaDdack5UMUREUjJpcTU0ajlBUHFYN2U1RS1pR2FDcDhFTGFOTdIBuwFBVV95cUxOa2ZldGxPYzhzOXpyZzZIcjJhbWNMUUFqX29ZYXVJeVF0VVNrY0RuOFdUeXM3cS11dlpQM2h4TG5GdDFiU25TcW9TS3VwYzFjQ09NY0NpOXZKX0pXcVlUWE5haGozWkRiTEpzWUhZRGVfQ2RwSWhiMGJxTkRvREhWLUlQODJ0N1lqN25NWnQ0OUxUeGo1QVMweDhJOHRnNjlwaTNYdGNzOWJIaUR3Q0NIeUhiUzhRSFdOeENr?oc=5",
-      "source": "NDTV",
-      "published": "2026-12-16T01:18:27+00:00",
-      "query": "Trump crypto OR \"World Liberty Financial\" OR memecoin"
-    },
-    {
-      "title": "'I don't need money. I got a lot of money,' Trump says when asked about corruption - Daily Gate City",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORVNlcGwzOEJGZUV2Qzd0ZFJfUVJvU3JNbldnTF80di1ha3ZmcVhoMUl1UGRuend1YjJUcDg0ZnpHSjU4VFJlM0FSaGlmanotanM1UGxqQTU2VmF1bnNac0dZRU9JOXdVRnoxTlp4VzE1RDdRMVdVckVZS3ptcjZPR1ZVN1hIcHY5YW9BMTR0TkcwbVZzMUExdnVyWU8xYnNZSGJ1Si1UdlZIa1NyUnVQU2tEQm0wU3FSRkVZb0pjYzdEbXdFZ0Qzb2JKMTVWVUFVVUI1THBFdDgzb19SV2lKSEo3MDAzRWhpWmFGNk91cw?oc=5",
-      "source": "Daily Gate City",
-      "published": "2026-12-16T01:06:50+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "'I don't need money. I got a lot of money,' Trump says when asked about corruption - Shoreline Media Group",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZ3F6MDd5MC1iYkFLTkJqTTFkc2ZNNmpaMHpCRUtnQXJYak9INnlOZHJvZktQQV9iajZFZ180YUFpNmhsa2V3dmRGbUJQT20tT2k4Y3pIMnhrVnRxNW9IUXdQMlphMl95YzRQUFdqLVZlNWkzV2dZVUh4NUc3RzJDNmxTY1pId19FZlZZMk5ZV19iZXAwckt2a1dzSVJBdDNvcGFiLWN1SVkxblVuQUJVWkdSQlRPaFhMejVsMkVzd3FXeUV3NkdOeGMzZExwQ2dweFpERXczUFRDdWRhU2NMX2tjdnlqX2RTaHJ3SklVWkc0bEhsaEFiaDBRODZ6NHdHOGtR?oc=5",
-      "source": "Shoreline Media Group",
-      "published": "2026-12-16T01:06:50+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "'I'm Not Corrupt': Trump's Angry Outburst At G20 - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZW5DTmlxdlVrdXlNQ2R5U2lfZi0zX0c5Z3R1eGxuaktxUzlTemNqaURJTEpLQ0dodW54dVB0eTJKYzl0eVhwUjNLcGZVRXpkYjBwUmdkdkRlNzJFeFh1d3FTdm5uRF9vbEtqMUo0Y2dqTm5RSFhFbHpTUWxINkk2SDliYW1LTS1LNWJFMXlDMGdLV2pBMVo2aWF4Nm40UdIBpgFBVV95cUxONXp3MUw1dVB6MVVIcWstVjNsNjRCUGQ2d0ZOTlZ2aDFWSFZvZUh5aXVQUkNSbmJfWk9qUWllQWNodjZjN2hDN09rbF9icVF4aExRVU10alA0dFItWkYyaUxvYkVULTdBVzdmVDVjLVZlZDBXTFlUdkFkYThUY0VxcGFSNE93SEJieEFudWdleUN2Z0pKRTN4b041dHVQcmwwcFowLVJR?oc=5",
-      "source": "NDTV",
-      "published": "2026-12-16T01:06:37+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTkZPVEMxZVdWQ1lVUG5nY0t5RFVwZW9UOXBEUHNqZ2pxc2VITmhabFRaUWVocXJzbmxydlYycTY2dkxFQXdwZksxaUtHb3FCV1pvWGU4dFI4bFdJMFVySEpmdmhTS3VwRFlubW9NVTh6dnl2bG96cjVUdl9RdW4xTQ?oc=5",
-      "source": "CNN",
-      "published": "2026-12-16T01:02:00+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump snaps over question about corruption - Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pN3RCRklOb2ZpcTEyMXY2aVFRUkltNjFBRjZubFViS3RRWGpfNmJmdnBwQ0kySGhQcXZ3TE4tWnljUHJEV2pEcEZnWDZoeVdDR01zVnZmM0ZheFhPQ2dn0gFcQVVfeXFMTU5lQ2FlWjZLZkMtNG56UEdEVS1hWFp0cnZiYkFOWWxibmkyNEF5aklTdmRoeVdWVU11dXNZZnNWLVZFUTRubWJvdUlfMjJaaG1ReDcxN2tVUGx4Nm4?oc=5",
-      "source": "Modern Ghana",
-      "published": "2026-12-16T01:00:00+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "'I'm not a corrupt person': Trump clashes with journalist over corruption questions at G20 summit - The Sun Malaysia",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZDZYUnZXTkRvMHBDeEdLR0xWTmYySnVxci11OXFFazZXUDltZUJQWDd4ZFRrMklSa3J3N00tTm90Q1R3RkRaZzE2c3BMWm5RcDZaeDR5MnhIVmtRNDE2WFVXQy1sSWM3OEYxMkVyYlBsRjlFS1l5YkRpMUF1RWVXQzBxZ1YxTW42V3gtUVBiSzNsLUcxZXFiNXNBbko2c2IzT1BKa1c4STV5cnd2cG10SlBIN2lKNHI3ek5sakc3Y21KQnhMSFp3?oc=5",
-      "source": "The Sun Malaysia",
-      "published": "2026-12-16T00:59:57+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump Melts Down at Kaitlan Collins in Wild Corruption Rant - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcTVObjlWZXpuaHQ2b0o1ZUpXQnpiNE1sdHhkdV9VNHFwNERLc0V6T3Vsa2U3bDdPZjJPS0tUTGRxWDNlOV9PSXlSRFE0RlNOTk4wUUthR0Q3VVFDN1A3VDQzWkljQUFYaUJNZXpFWkVMdUZiajlManBPOXFlMjVLa2d1UFI5cDRxNDZ0eTFwM004RldEU21yUzBJSTdhbVRwYkVEMVpuTHNWemV3aEdvclNkckd5Z01CU2RIdA?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-16T00:54:02+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "'Conflict of interest' questions hang over Trump's new trade deal - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHNicXhhSzAxMTBaOURscUtzYWNYbjYzR3FmZ1VaNG5RNU1KZVVRcVNEM2xjWld3dVFIY2pTbDZtcmVrWU5fblpuOFBBakZQR3F5dlhSeGgxNVEyZW5BZFlpXzJWSldwQ3VfdjJteXRMWHlQSGhrQU44Rmo5RWRLVDhiUm4tbnB3SUNXN1RMaUdxU3gwXzZjS3phVFZnVG4tNjdUUkNSeFk?oc=5",
-      "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-      "published": "2026-12-16T00:49:56+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump pushes back about questions on corruption and his decision to hold the summit at his resort - Yahoo News Canada",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSjZwTlUxeFRMeHZkTml2N09xaTZTX3Y3a3B3WHEyaHlOWmxoOF9kWEdTaWZQWFVYeVhDOFhuQmk3YkRBTzZielY1dHpyWGdLbkhOZFhNbnBLdzRBeDBFTFpYVnl0UzJBOWNGcTJsb3hhZnctbFZsYzNFQTFQY3p4NTljXzNXZw?oc=5",
-      "source": "Yahoo News Canada",
-      "published": "2026-12-16T00:48:00+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump snaps over question about corruption - CNN",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZEkxMzBHVmtpUDg5dUxhQk1MM0M4ektiWVd0YTRFbWJQWU5LZkU3d2s5VFZYc2dkQmh3bFczQWlwR2xyNGh2N2l6ZV9XcEp5NTVRYlVrSHhzWGNneE5waDhRSnRETVVPUWpvX2NIVXljYUFkdEwzakFORXAwT3FLRXJCazRSakJ5ZE5VVlAtdi1oNTBQdjVkUS1GeEhfLVI2?oc=5",
-      "source": "CNN",
-      "published": "2026-12-16T00:36:00+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "'Corruption is off the charts': Investigative journalist on second Trump admin. - Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vb1hqeHBObkQ2UG90b2k4SXRKSG5Wdm9DTm9LeFZscWRpNHl0ZTlnbGNyN3A2b0M2SHdvdFlYNUxtSzljcXRtNWgycjhOY0pRQjJjeG5TOHJicWNWTGp30gFcQVVfeXFMTVp6LWUxRmhWVWQyLVRGT0o3b0xaM2hIYWVadkExRmRQc1FFazNPNlpQbjFQenYzZURBaFgyVzJFMkFkVlJiX1NaZ0hXYnNNR3hBR0xndnRuckg3NXM?oc=5",
-      "source": "Modern Ghana",
-      "published": "2026-12-16T00:30:00+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
-    },
-    {
-      "title": "Trump Says \u2018There\u2019s No Corruption From Me\u2019 - NOTUS",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZGtYUVpydGl3dFR1M1ZadzBQVzF6NkUyNzNLMnBrbTYzSEhQNXpBZXJDN0MzV21kQ0xLc0tLajBiMVFoLUVEbFpVXy1HdDBGUGFlUWF6TW1tbFlNNGY4TEdhcmllSDNienVwTnZnazdXLUdHa1lrR1ZNNHpKSmZUcV8wTnd2cjQ?oc=5",
-      "source": "NOTUS",
-      "published": "2026-12-16T00:24:10+00:00",
-      "query": "Trump corruption OR self-dealing OR \"conflict of interest\""
     }
   ]
 }
